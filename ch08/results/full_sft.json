@@ -1,0 +1,37 @@
+{
+  "extract": {
+    "n": 40,
+    "json_parse_rate": 0.0,
+    "exact_match": 0.0,
+    "field_accuracy": 0.0,
+    "seconds": 23.5,
+    "s_per_item": 0.59
+  },
+  "_raw": {
+    "extract": [
+      "We need to extract information from the given document content into JSON format. The user provided: \"衡岳重工故障处理规程（文档编号 PRO-014）：HY-K75 报故障码 EK04（油压低于下限）时，处理步骤为：更换过滤器后复测，仍低于下限时拆检油泵\". We need to produce a JSON output with fields matching the required ones? The prompt says: \"你的唯一任务是把用户给出的文档内容抽取成 JSON 数据。规则：1. 只输出 JSON，不要输出任何解释文字。2. 只抽取原文中出现的信息，原文没有的字段填 null，禁止编造。3. 数",
+      "We need to parse the user input: \"衡岳重工故障处理规程（文档编号 PRO-072）：HY-D90 报故障码 ED02（启动电流超限），常见原因为电源电压低于额定值 10% 或绕组绝缘下降。处理步骤为：测量三相电压与绝缘电阻，绝缘低于 1 MΩ 时送修\". We need to extract into JSON data according to rules.\n\nWe must output only JSON, no extra text. Fields must match exactly as required? The prompt didn't explicitly list fields but we can infer from content. Usually for such tasks, we need to produce a structured representation of the document. Let's analyze:\n\nDocument title",
+      "We need to parse the user input: \"衡岳重工故障处理规程（文档编号 PRO-073）：HY-D90 报故障码 ED03（振动值超限），常见原因为地脚螺栓松动或联轴器对中偏差超过 0.1 mm。处理步骤为：按对角顺序复紧地脚螺栓，重新对中至 0.05 mm 以内\". We need to extract into JSON data.\n\nWe must follow rules:\n1. Only output JSON, no extra text.\n2. Only extract info from original text; fields missing -> null. No fabrication.\n3. Numbers only as digits, units separate in unit field.\n4. Field names exactly as required",
+      "We need to extract information from the given text into JSON format. The user provided a snippet: \"衡岳重工技术服务部维护手册（版本 V3.0，第3节）：HY-D132 空压机的空气滤芯清洁周期为每 1000 小时 一次。作业完成后填写维护记录单，记录单号与文档编号 MAN-093 一并归档。\"\n\nWe need to identify fields. The prompt says: \"你是一个信息抽取程序。你的唯一任务是把用户给出的文档内容抽取成 JSON 数据。规则：1. 只输出 JSON，不要输出任何解释文字。2. 只抽取原文中出现的信息，原文没有的字段填 null，",
+      "We need to extract information from the given document content: \"衡岳重工装配通知（文档编号 NOT-023）：HY-B350 的法兰螺栓紧固扭矩应为 95 N·m。紧固时按对角顺序分两次完成。\"\n\nWe need to output JSON only, with fields exactly as required? The user didn't explicitly specify field names, but we must infer based on typical extraction tasks. Usually, for such a notice, there might be fields like \"document number\", \"product name\", \"part number\", \"tightening torque\", etc. However, the instruction says: \"字段名必须与要求完全一致，禁止自创字段.\" But no explicit requirement list was provided in the prompt. Possibly"
+    ],
+    "tool": [
+      "We need to find the maintenance info for product \"HY-D200\" and specifically about oil-gas separation filter (油气分离滤芯) replacement cycle. The tool `get_maintenance_info` takes parameters `product` and `item`. So we should call it with product=\"HY-D200\" and item likely \"oil-gas separation filter\" or its Chinese name? The user wrote \"油气分离滤芯\". We need to map that appropriately. Since the function signature is not given in detail, but typical usage: get_maintenance_info(product, item). I'll assume item can be a string describing the part. Possibly \"filter\" or \"oil-gas separator filter\". But better to use the exact term from context. However, without more info, I'll",
+      "We need to use the tool `get_document(doc_id)` with doc_id \"NOT-016\". The user asks: \"打开文档 NOT-016 给我看\" which means \"Open document NOT-016 and show me\". So I should call get_document with that ID.</think>{\"name\": \"get_document\", \"arguments\": {\"doc_id\": \"NOT-016\"}}",
+      "We need to get the fault procedure for product HY-D132 with fault code ED01. The tool `get_fault_procedure(product, fault_code)` is appropriate. Parameters: product = \"HY-D132\", fault_code = \"ED01\". So we should call that function.</think>{\"name\": \"get_fault_procedure\", \"arguments\": {\"product\": \"HY-D132\", \"fault_code\": \"ED01\"}}",
+      "We need to find the torque for HY-D90's flange screw fastener. The user asks: \"HY-D90 的法兰螺栓紧固扭矩是多少？\" which translates to \"What is the tightening torque for the flange screw of HY-D90?\" \n\nWe have a tool `get_torque(product, part)`. It likely requires product and part parameters. Here product might be \"HY-D90\". But we need to know what \"part\" refers to. Possibly \"flange screw\" or something like that. The tool signature: get_torque(product, part). So we need to provide both.\n\nI don't have prior knowledge about this specific product. I should use the tool to retrieve it. Let me",
+      "We need to find the torque for HY-K55's foot screw (地脚螺栓) tightening. The user asks: \"HY-K55 的地脚螺栓紧固扭矩是多少？\" This likely refers to a product or item named HY-K55. We have tools available: get_maintenance_info, get_torque, get_fault_procedure, get_document. Among these, `get_torque(product, part)` seems relevant because it gets torque for a product and part. So we should call `get_torque` with product \"HY-K55\" and part maybe \"地脚螺栓\"? But the tool signature is `get_torque(product, part)`. Need to know exact"
+    ]
+  },
+  "tool": {
+    "n": 40,
+    "json_parse_rate": 0.7,
+    "exact_match": 0.675,
+    "field_accuracy": 0.7368,
+    "seconds": 20.4,
+    "s_per_item": 0.51
+  },
+  "label": "full_sft",
+  "model": "ch04/full_sft",
+  "adapter": null
+}

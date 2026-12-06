@@ -1,0 +1,37 @@
+{
+  "extract": {
+    "n": 40,
+    "json_parse_rate": 1.0,
+    "exact_match": 1.0,
+    "field_accuracy": 1.0,
+    "seconds": 15.8,
+    "s_per_item": 0.39
+  },
+  "_raw": {
+    "extract": [
+      "</think>{\"product\": \"HY-K75\", \"fault_code\": \"EK04\", \"action\": \"更换过滤器后复测，仍低于下限时拆检油泵\", \"doc_id\": \"PRO-014\"}",
+      "</think>{\"product\": \"HY-D90\", \"fault_code\": \"ED02\", \"action\": \"测量三相电压与绝缘电阻，绝缘低于 1 MΩ 时送修\", \"doc_id\": \"PRO-072\"}",
+      "</think>{\"product\": \"HY-D90\", \"fault_code\": \"ED03\", \"action\": \"按对角顺序复紧地脚螺栓，重新对中至 0.05 mm 以内\", \"doc_id\": \"PRO-073\"}",
+      "</think>{\"product\": \"HY-D132\", \"item\": \"空气滤芯清洁\", \"value\": 1000, \"unit\": \"小时\", \"doc_id\": \"MAN-093\"}",
+      "</think>{\"product\": \"HY-B350\", \"part\": \"法兰螺栓\", \"value\": 95, \"unit\": \"N·m\", \"doc_id\": \"NOT-023\"}"
+    ],
+    "tool": [
+      "</think>{\"name\": \"get_maintenance_info\", \"arguments\": {\"product\": \"HY-D200\", \"item\": \"油气分离滤芯更换\"}}",
+      "</think>{\"name\": \"get_document\", \"arguments\": {\"doc_id\": \"NOT-016\"}}",
+      "</think>{\"name\": \"get_fault_procedure\", \"arguments\": {\"product\": \"HY-D132\", \"fault_code\": \"ED01\"}}",
+      "</think>{\"name\": \"get_torque\", \"arguments\": {\"product\": \"HY-D90\", \"part\": \"法兰螺栓\"}}",
+      "</think>{\"name\": \"get_torque\", \"arguments\": {\"product\": \"HY-K55\", \"part\": \"地脚螺栓\"}}"
+    ]
+  },
+  "tool": {
+    "n": 40,
+    "json_parse_rate": 1.0,
+    "exact_match": 1.0,
+    "field_accuracy": 1.0,
+    "seconds": 7.1,
+    "s_per_item": 0.18
+  },
+  "label": "lora",
+  "model": "LiquidAI/LFM3-1.7B",
+  "adapter": "ch05/lora_small"
+}

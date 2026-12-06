@@ -1,0 +1,37 @@
+{
+  "extract": {
+    "n": 40,
+    "json_parse_rate": 0.275,
+    "exact_match": 0.0,
+    "field_accuracy": 0.0,
+    "seconds": 194.9,
+    "s_per_item": 4.87
+  },
+  "_raw": {
+    "extract": [
+      "{\"文档名称\":\"衡岳重工故障处理规程\",\"文档编号\":\"PRO-014\",\"设备型号\":\"HY-K75\",\"故障码\":\"EK04\",\"故障描述\":\"油压低于下限\",\"处理步骤\":[\"更换过滤器后复测\",\"仍低于下限时拆检油泵\"]}",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "tool": [
+      "{\"name\":\"get_maintenance_info\",\"arguments\":{\"product\":\"HY-D200\",\"item\":\"油气分离滤芯更换周期\"}}",
+      "{\"name\": \"get_document\", \"arguments\": {\"doc_id\": \"NOT-016\"}}",
+      "{\"name\": \"get_fault_procedure\", \"arguments\": {\"product\": \"HY-D132\", \"fault_code\": \"ED01\"}}",
+      "{\"name\": \"get_torque\", \"arguments\": {\"product\": \"HY-D90\", \"part\": \"法兰螺栓\"}}",
+      "{\"name\": \"get_torque\", \"arguments\": {\"product\": \"HY-K55\", \"part\": \"地脚螺栓\"}}"
+    ]
+  },
+  "tool": {
+    "n": 40,
+    "json_parse_rate": 1.0,
+    "exact_match": 0.8,
+    "field_accuracy": 0.9252,
+    "seconds": 65.7,
+    "s_per_item": 1.64
+  },
+  "label": "cloud",
+  "model": "openrouter:deepseek/deepseek-v4.1-flash",
+  "adapter": null
+}
