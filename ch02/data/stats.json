@@ -1,0 +1,26 @@
+{
+  "seed": 20261206,
+  "extract": {
+    "train": 206,
+    "valid": 24,
+    "eval": 40
+  },
+  "tool": {
+    "train": 188,
+    "valid": 24,
+    "eval": 40
+  },
+  "mixed_train": 394,
+  "mixed_valid": 48,
+  "extract_target_kinds": {
+    "['action', 'doc_id', 'fault_code', 'product']": 126,
+    "['doc_id', 'item', 'product', 'unit', 'value']": 108,
+    "['doc_id', 'part', 'product', 'unit', 'value']": 36
+  },
+  "tool_names": {
+    "get_document": 90,
+    "get_torque": 36,
+    "get_fault_procedure": 72,
+    "get_maintenance_info": 54
+  }
+}
