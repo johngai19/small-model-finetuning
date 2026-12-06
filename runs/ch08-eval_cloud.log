@@ -1,0 +1,3 @@
+extract {"n": 40, "json_parse_rate": 0.275, "exact_match": 0.0, "field_accuracy": 0.0, "seconds": 194.9, "s_per_item": 4.87}
+tool {"n": 40, "json_parse_rate": 1.0, "exact_match": 0.8, "field_accuracy": 0.9252, "seconds": 65.7, "s_per_item": 1.64}
+WROTE ch08/results/cloud.json

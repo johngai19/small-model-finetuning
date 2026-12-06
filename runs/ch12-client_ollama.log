@@ -1,0 +1,3 @@
+backend: ollama model: finetuned-small
+{"n": 20, "json_parse_rate": 1.0, "exact_match": 0.95, "field_accuracy": 0.9863, "latency_s_mean": 0.31, "latency_s_p95": 1.22}
+WROTE /root/finetune-book/code/ch12/serving_ollama.json

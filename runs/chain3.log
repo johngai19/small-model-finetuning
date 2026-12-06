@@ -1,0 +1,13 @@
+=== ch04-train_full START 02:31:09
+=== ch04-train_full rc=1 END 02:31:22
+=== ch08-eval_full START 02:31:22
+=== ch08-eval_full rc=1 END 02:31:24
+=== ch09-forgetting_full START 02:31:24
+=== ch09-forgetting_full rc=1 END 02:31:27
+=== ch06-compare_quant START 02:31:27
+=== ch06-compare_quant rc=0 END 02:35:04
+=== ch10-merge START 02:35:04
+=== ch10-merge rc=1 END 02:35:07
+=== ch07-train_dpo START 02:35:07
+=== ch07-train_dpo rc=0 END 02:37:02
+CHAIN3_ALL_DONE

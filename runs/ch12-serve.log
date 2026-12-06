@@ -1,0 +1,5 @@
+ollama create rc=0
+ollama client rc=0
+{"object":"list","data":[{"id":"/root/finetune-book/code/ch05/lora_small_merged","object":"model","created":1796587014,"owned_by":"vllm","root":"/root/finetune-book/code/ch05/lora_small_merged","parent":null,"max_model_len":1024,"permission":[{"id":"modelperm-97a7cc59111e09e7","object":"model_permis
+vllm client rc=0
+CH12_DONE

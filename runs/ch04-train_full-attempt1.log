@@ -1,0 +1,8 @@
+train rows=394 model=LiquidAI/LFM3-1.7B device=NVIDIA GeForce RTX 3060
+Traceback (most recent call last):
+  File "/root/finetune-book/code/ch04/train_full.py", line 56, in <module>
+    main()
+  File "/root/finetune-book/code/ch04/train_full.py", line 37, in main
+    cfg = SFTConfig(
+          ^^^^^^^^^^
+TypeError: SFTConfig.__init__() got an unexpected keyword argument 'warmup_ratio'

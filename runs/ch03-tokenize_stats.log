@@ -1,0 +1,12 @@
+tokenizer: LiquidAI/LFM3-1.7B | chat template present: True
+mixed_train {"prompt_tokens": {"n": 394, "mean": 144.4, "p50": 161, "p95": 191, "max": 202}, "completion_tokens": {"n": 394, "mean": 39.3, "p50": 42, "p95": 57, "max": 58}, "full_tokens": {"n": 394, "mean": 183.7, "p50": 206, "p95": 247, "max": 260}, "masked_fraction_mean": 0.786}
+extract_eval {"prompt_tokens": {"n": 40, "mean": 181.9, "p50": 181, "p95": 201, "max": 201}, "completion_tokens": {"n": 40, "mean": 49.9, "p50": 51, "p95": 58, "max": 58}, "full_tokens": {"n": 40, "mean": 231.8, "p50": 229, "p95": 259, "max": 259}, "masked_fraction_mean": 0.785}
+tool_eval {"prompt_tokens": {"n": 40, "mean": 105.2, "p50": 106, "p95": 112, "max": 112}, "completion_tokens": {"n": 40, "mean": 30.1, "p50": 33, "p95": 36, "max": 36}, "full_tokens": {"n": 40, "mean": 135.3, "p50": 142, "p95": 145, "max": 145}, "masked_fraction_mean": 0.779}
+---- rendered example (prefix) ----
+<|startoftext|><|im_start|>system
+你是一个工具调用程序。根据用户请求，只输出一个 JSON 对象，格式为 {"name": "工具名", "arguments": {...}}，不要输出任何解释文字。可用工具：get_maintenance_info(product, item)、get_torque(product, part)、get_fault_procedure(product, fault_code)、get_document(doc_id)。<|im_end|>
+<|im_start|>user
+查一下 HY-B350 的空气滤芯清洁周期<|im_end|>
+<|im_start|>assistant
+<think></think>{"name": "get_maintenance_info", "arguments": {"product": "HY-B350", "item": "空气滤芯清洁"}}<|im_end|>
+

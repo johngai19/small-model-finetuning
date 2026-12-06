@@ -1,0 +1,13 @@
+=== ch04-train_full START 03:34:36
+=== ch04-train_full rc=0 END 03:37:39
+=== ch08-eval_full START 03:37:39
+=== ch08-eval_full rc=0 END 03:38:24
+=== ch09-forgetting_full START 03:38:24
+=== ch09-forgetting_full rc=0 END 03:38:31
+=== ch11-convert_gguf START 03:38:31
+=== ch11-convert_gguf rc=1 END 03:38:59
+=== ch11-run_gguf START 03:38:59
+=== ch11-run_gguf rc=1 END 03:39:00
+=== ch16-run_all START 03:39:00
+=== ch16-run_all rc=1 END 03:40:12
+CHAIN5_ALL_DONE

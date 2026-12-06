@@ -1,0 +1,25 @@
+=== ch04-train_full START 02:08:22
+=== ch04-train_full rc=1 END 02:08:37
+=== ch08-eval_base START 02:08:37
+=== ch08-eval_base rc=0 END 02:09:22
+=== ch08-eval_full START 02:09:22
+=== ch08-eval_full rc=1 END 02:09:24
+=== ch05-train_lora_small START 02:09:24
+=== ch05-train_lora_small rc=0 END 02:11:47
+=== ch08-eval_lora START 02:11:47
+=== ch08-eval_lora rc=0 END 02:12:10
+=== ch06-compare_quant START 02:12:10
+=== ch06-compare_quant rc=1 END 02:24:05
+=== ch10-merge START 02:24:05
+=== ch10-merge rc=1 END 02:25:03
+=== ch07-build_preferences START 02:25:03
+=== ch07-build_preferences rc=0 END 02:25:03
+=== ch07-train_dpo START 02:25:03
+=== ch07-train_dpo rc=0 END 02:26:56
+=== ch09-forgetting_base START 02:26:56
+=== ch09-forgetting_base rc=0 END 02:27:04
+=== ch09-forgetting_full START 02:27:04
+=== ch09-forgetting_full rc=1 END 02:27:06
+=== ch05-train_qlora_large START 02:27:06
+=== ch05-train_qlora_large rc=0 END 02:30:57
+CHAIN1_ALL_DONE

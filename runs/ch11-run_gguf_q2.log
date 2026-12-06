@@ -1,0 +1,7 @@
+llama_kv_cache_iswa: using full-size SWA cache (ref: https://github.com/ggml-org/llama.cpp/pull/13194#issuecomment-2868343055)
+llama_kv_cache: the V embeddings have different sizes across layers and FA is not enabled - padding V cache to 512
+llama_kv_cache: the V embeddings have different sizes across layers and FA is not enabled - padding V cache to 512
+loaded ch11/gguf_out/finetuned-small-q2_k.gguf in 0.7s
+extract {"n": 20, "json_parse_rate": 0.65, "exact_match": 0.0, "field_accuracy": 0.0222, "seconds": 93.8}
+tool {"n": 20, "json_parse_rate": 0.3, "exact_match": 0.0, "field_accuracy": 0.0, "seconds": 70.2}
+WROTE /root/finetune-book/code/ch11/gguf_eval_finetuned-small-q2_k.json

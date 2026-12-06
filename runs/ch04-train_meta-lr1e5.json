@@ -1,0 +1,10 @@
+{
+  "model": "LiquidAI/LFM3-1.7B",
+  "rows": 394,
+  "epochs": 2.0,
+  "optim": "adafactor",
+  "train_loss": 1.3211,
+  "optimizer_steps": 100,
+  "train_runtime_s": 176.1,
+  "peak_gpu_mem_gb": 7.98
+}

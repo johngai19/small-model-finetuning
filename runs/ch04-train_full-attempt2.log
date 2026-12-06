@@ -1,0 +1,44 @@
+train rows=394 model=LiquidAI/LFM3-1.7B device=NVIDIA GeForce RTX 3060
+Loading weights:   0%|          | 0/286 [00:00<?, ?it/s]Loading weights:  11%|█         | 32/286 [00:00<00:00, 316.31it/s]Loading weights:  23%|██▎       | 66/286 [00:00<00:00, 328.24it/s]Loading weights:  35%|███▍      | 99/286 [00:00<00:00, 326.05it/s]Loading weights:  48%|████▊     | 138/286 [00:00<00:00, 348.41it/s]Loading weights:  63%|██████▎   | 179/286 [00:00<00:00, 366.98it/s]Loading weights:  76%|███████▌  | 216/286 [00:00<00:00, 347.66it/s]Loading weights:  90%|█████████ | 258/286 [00:00<00:00, 365.54it/s]Loading weights: 100%|██████████| 286/286 [00:00<00:00, 360.39it/s]
+Tokenizing train dataset:   0%|          | 0/394 [00:00<?, ? examples/s]Tokenizing train dataset:  64%|██████▎   | 251/394 [00:00<00:00, 2492.96 examples/s]Tokenizing train dataset: 100%|██████████| 394/394 [00:00<00:00, 2258.38 examples/s]
+Building labels for train dataset:   0%|          | 0/394 [00:00<?, ? examples/s]Building labels for train dataset: 100%|██████████| 394/394 [00:00<00:00, 13201.54 examples/s]
+Truncating train dataset:   0%|          | 0/394 [00:00<?, ? examples/s]Truncating train dataset: 100%|██████████| 394/394 [00:00<00:00, 22695.58 examples/s]
+Dropping fully masked examples from train dataset:   0%|          | 0/394 [00:00<?, ? examples/s]Dropping fully masked examples from train dataset: 100%|██████████| 394/394 [00:00<00:00, 67953.28 examples/s]
+  0%|          | 0/100 [00:00<?, ?it/s][transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+Traceback (most recent call last):
+  File "/root/finetune-book/code/ch04/train_full.py", line 60, in <module>
+    main()
+  File "/root/finetune-book/code/ch04/train_full.py", line 49, in main
+    result = trainer.train()
+             ^^^^^^^^^^^^^^^
+  File "/root/finetune-book/venv/lib/python3.12/site-packages/transformers/trainer.py", line 1591, in train
+    return inner_training_loop(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/root/finetune-book/venv/lib/python3.12/site-packages/transformers/trainer.py", line 1675, in _inner_training_loop
+    self._run_epoch(
+  File "/root/finetune-book/venv/lib/python3.12/site-packages/transformers/trainer.py", line 1980, in _run_epoch
+    self.optimizer.step()
+  File "/root/finetune-book/venv/lib/python3.12/site-packages/torch/optim/lr_scheduler.py", line 166, in wrapper
+    return func.__get__(opt, opt.__class__)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/finetune-book/venv/lib/python3.12/site-packages/accelerate/optimizer.py", line 186, in step
+    self.optimizer.step(closure)
+  File "/root/finetune-book/venv/lib/python3.12/site-packages/torch/optim/optimizer.py", line 567, in wrapper
+    out = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/finetune-book/venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 158, in no_grad
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/finetune-book/venv/lib/python3.12/site-packages/bitsandbytes/optim/optimizer.py", line 331, in step
+    self.init_state(group, p, gindex, pindex)
+  File "/root/finetune-book/venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 158, in no_grad
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/finetune-book/venv/lib/python3.12/site-packages/bitsandbytes/optim/optimizer.py", line 521, in init_state
+    state["state2"] = self.get_state_buffer(p, dtype=torch.uint8)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/finetune-book/venv/lib/python3.12/site-packages/bitsandbytes/optim/optimizer.py", line 384, in get_state_buffer
+    return torch.zeros_like(p, dtype=dtype, device=p.device)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 16.00 MiB. GPU 0 has a total capacity of 11.63 GiB of which 16.81 MiB is free. Process 215744 has 192.00 MiB memory in use. Process 319761 has 120.00 MiB memory in use. Including non-PyTorch memory, this process has 11.25 GiB memory in use. Of the allocated memory 11.08 GiB is allocated by PyTorch, and 28.10 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+  0%|          | 0/100 [00:03<?, ?it/s]
