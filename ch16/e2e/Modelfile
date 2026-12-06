@@ -1,0 +1,2 @@
+FROM /root/finetune-book/code/ch16/e2e/gguf/e2e-small-q4_k_m.gguf
+PARAMETER temperature 0
