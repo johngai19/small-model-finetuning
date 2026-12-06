@@ -1,0 +1,120 @@
+{"q": "按 V2.1 版手册，HY-D200 的润滑油更换周期是多少？", "gold": ["MAN-097"], "type": "version", "answer": "6000 小时", "qid": "Q001"}
+{"q": "HY-K55 报故障码 EK04（油压低于下限）应如何处理？", "gold": ["PRO-013"], "type": "fault", "answer": "更换过滤器后复测，仍低于下限时拆检油泵", "qid": "Q002"}
+{"q": "HY-B200 报故障码 EB01（排气温度过高）应如何处理？", "gold": ["PRO-036"], "type": "fault", "answer": "停机冷却后清理风道，补液至上下限之间，复测温度", "qid": "Q003"}
+{"q": "HY-K110 的端盖螺栓紧固扭矩应为多少？", "gold": ["NOT-006"], "type": "fact", "answer": "65 N·m", "qid": "Q004"}
+{"q": "HY-K110 的地脚螺栓紧固扭矩应为多少？", "gold": ["NOT-003"], "type": "fact", "answer": "210 N·m", "qid": "Q005"}
+{"q": "HY-K110 的联轴器螺栓紧固扭矩应为多少？", "gold": ["NOT-009"], "type": "fact", "answer": "110 N·m", "qid": "Q006"}
+{"q": "HY-K75 报故障码 EK05（通讯中断）应如何处理？", "gold": ["PRO-018"], "type": "fault", "answer": "检查终端电阻为 120 Ω，屏蔽层单端接地", "qid": "Q007"}
+{"q": "按 V2.1 版手册，HY-K110 的油气分离滤芯更换周期是多少？", "gold": ["MAN-026"], "type": "version", "answer": "8000 小时", "qid": "Q008"}
+{"q": "HY-D90 的绝缘电阻复测周期是多少？", "gold": ["MAN-084"], "type": "fact", "answer": "6 个月", "qid": "Q009"}
+{"q": "HY-B200 的油气分离滤芯更换周期是多少？", "gold": ["MAN-044"], "type": "fact", "answer": "3000 小时", "qid": "Q010"}
+{"q": "HY-K110 报故障码 EK05（通讯中断）应如何处理？", "gold": ["PRO-019"], "type": "fault", "answer": "检查终端电阻为 120 Ω，屏蔽层单端接地", "qid": "Q011"}
+{"q": "按 V2.1 版手册，HY-K55 的润滑油更换周期是多少？", "gold": ["MAN-001"], "type": "version", "answer": "2000 小时", "qid": "Q012"}
+{"q": "按 V2.1 版手册，HY-K110 的冷却液更换周期是多少？", "gold": ["MAN-028"], "type": "version", "answer": "36 个月", "qid": "Q013"}
+{"q": "HY-K110 报故障码 EK06（压力建立缓慢）应如何处理？", "gold": ["PRO-023"], "type": "fault", "answer": "肥皂水检漏，修复后做保压测试", "qid": "Q014"}
+{"q": "按 V2.1 版手册，HY-K110 的绝缘电阻复测周期是多少？", "gold": ["MAN-030"], "type": "version", "answer": "18 个月", "qid": "Q015"}
+{"q": "按 V2.1 版手册，HY-B350 的皮带张紧检查周期是多少？", "gold": ["MAN-053"], "type": "version", "answer": "2000 小时", "qid": "Q016"}
+{"q": "HY-K55 报故障码 EK04（油压低于下限）应如何处理？", "gold": ["PRO-016"], "type": "fault", "answer": "更换过滤器后复测，仍低于下限时拆检油泵", "qid": "Q017"}
+{"q": "HY-D200 报故障码 ED08（频繁启停）应如何处理？", "gold": ["PRO-095"], "type": "fault", "answer": "将压力带放宽至 0.15 MPa 以上，核算储气罐容积", "qid": "Q018"}
+{"q": "HY-D200 的联轴器螺栓紧固扭矩应为多少？", "gold": ["NOT-033"], "type": "fact", "answer": "110 N·m", "qid": "Q019"}
+{"q": "HY-K110 的法兰螺栓紧固扭矩应为多少？", "gold": ["NOT-012"], "type": "fact", "answer": "150 N·m", "qid": "Q020"}
+{"q": "HY-D200 的润滑油更换周期是多少？", "gold": ["MAN-103"], "type": "fact", "answer": "6000 小时", "qid": "Q021"}
+{"q": "HY-K55 的地脚螺栓紧固扭矩应为多少？", "gold": ["NOT-001"], "type": "fact", "answer": "85 N·m", "qid": "Q022"}
+{"q": "HY-D200 的法兰螺栓紧固扭矩应为多少？", "gold": ["NOT-036"], "type": "fact", "answer": "150 N·m", "qid": "Q023"}
+{"q": "按 V2.1 版手册，HY-K75 的润滑油更换周期是多少？", "gold": ["MAN-013"], "type": "version", "answer": "4000 小时", "qid": "Q024"}
+{"q": "HY-B500 的润滑油更换周期是多少？", "gold": ["MAN-067"], "type": "fact", "answer": "6000 小时", "qid": "Q025"}
+{"q": "HY-D200 的端盖螺栓紧固扭矩应为多少？", "gold": ["NOT-030"], "type": "fact", "answer": "65 N·m", "qid": "Q026"}
+{"q": "按 V2.1 版手册，HY-B200 的润滑油更换周期是多少？", "gold": ["MAN-037"], "type": "version", "answer": "2000 小时", "qid": "Q027"}
+{"q": "按 V2.1 版手册，HY-D90 的皮带张紧检查周期是多少？", "gold": ["MAN-077"], "type": "version", "answer": "1000 小时", "qid": "Q028"}
+{"q": "HY-K75 的润滑油更换周期是多少？", "gold": ["MAN-019"], "type": "fact", "answer": "4000 小时", "qid": "Q029"}
+{"q": "HY-D132 的皮带张紧检查周期是多少？", "gold": ["MAN-095"], "type": "fact", "answer": "2000 小时", "qid": "Q030"}
+{"q": "HY-K55 的空气滤芯清洁周期是多少？", "gold": ["MAN-009"], "type": "fact", "answer": "500 小时", "qid": "Q031"}
+{"q": "按 V2.1 版手册，HY-D200 的绝缘电阻复测周期是多少？", "gold": ["MAN-102"], "type": "version", "answer": "18 个月", "qid": "Q032"}
+{"q": "HY-D90 的法兰螺栓紧固扭矩应为多少？", "gold": ["NOT-034"], "type": "fact", "answer": "60 N·m", "qid": "Q033"}
+{"q": "HY-B500 的油气分离滤芯更换周期是多少？", "gold": ["MAN-068"], "type": "fact", "answer": "8000 小时", "qid": "Q034"}
+{"q": "HY-D132 的绝缘电阻复测周期是多少？", "gold": ["MAN-096"], "type": "fact", "answer": "12 个月", "qid": "Q035"}
+{"q": "按 V2.1 版手册，HY-B200 的绝缘电阻复测周期是多少？", "gold": ["MAN-042"], "type": "version", "answer": "6 个月", "qid": "Q036"}
+{"q": "按 V2.1 版手册，HY-D200 的皮带张紧检查周期是多少？", "gold": ["MAN-101"], "type": "version", "answer": "3000 小时", "qid": "Q037"}
+{"q": "按 V2.1 版手册，HY-B350 的冷却液更换周期是多少？", "gold": ["MAN-052"], "type": "version", "answer": "24 个月", "qid": "Q038"}
+{"q": "HY-K55 的油气分离滤芯更换周期是多少？", "gold": ["MAN-008"], "type": "fact", "answer": "3000 小时", "qid": "Q039"}
+{"q": "按 V2.1 版手册，HY-B350 的绝缘电阻复测周期是多少？", "gold": ["MAN-054"], "type": "version", "answer": "12 个月", "qid": "Q040"}
+{"q": "HY-K55 的皮带张紧检查周期是多少？", "gold": ["MAN-011"], "type": "fact", "answer": "1000 小时", "qid": "Q041"}
+{"q": "按 V2.1 版手册，HY-K110 的润滑油更换周期是多少？", "gold": ["MAN-025"], "type": "version", "answer": "6000 小时", "qid": "Q042"}
+{"q": "HY-D90 报故障码 ED03（振动值超限）应如何处理？", "gold": ["PRO-076"], "type": "fault", "answer": "按对角顺序复紧地脚螺栓，重新对中至 0.05 mm 以内", "qid": "Q043"}
+{"q": "HY-B350 的法兰螺栓紧固扭矩应为多少？", "gold": ["NOT-023"], "type": "fact", "answer": "95 N·m", "qid": "Q044"}
+{"q": "HY-K75 的冷却液更换周期是多少？", "gold": ["MAN-022"], "type": "fact", "answer": "24 个月", "qid": "Q045"}
+{"q": "HY-K75 报故障码 EK04（油压低于下限）应如何处理？", "gold": ["PRO-014"], "type": "fault", "answer": "更换过滤器后复测，仍低于下限时拆检油泵", "qid": "Q046"}
+{"q": "HY-B500 的法兰螺栓紧固扭矩应为多少？", "gold": ["NOT-024"], "type": "fact", "answer": "150 N·m", "qid": "Q047"}
+{"q": "HY-K75 的空气滤芯清洁周期是多少？", "gold": ["MAN-021"], "type": "fact", "answer": "1000 小时", "qid": "Q048"}
+{"q": "按 V2.1 版手册，HY-D132 的皮带张紧检查周期是多少？", "gold": ["MAN-089"], "type": "version", "answer": "2000 小时", "qid": "Q049"}
+{"q": "HY-D90 的皮带张紧检查周期是多少？", "gold": ["MAN-083"], "type": "fact", "answer": "1000 小时", "qid": "Q050"}
+{"q": "HY-K55 报故障码 EK02（启动电流超限）应如何处理？", "gold": ["PRO-008"], "type": "fault", "answer": "测量三相电压与绝缘电阻，绝缘低于 1 MΩ 时送修", "qid": "Q051"}
+{"q": "HY-K110 报故障码 EK04（油压低于下限）应如何处理？", "gold": ["PRO-015"], "type": "fault", "answer": "更换过滤器后复测，仍低于下限时拆检油泵", "qid": "Q052"}
+{"q": "HY-B200 报故障码 EB05（通讯中断）应如何处理？", "gold": ["PRO-049"], "type": "fault", "answer": "检查终端电阻为 120 Ω，屏蔽层单端接地", "qid": "Q053"}
+{"q": "HY-K110 报故障码 EK02（启动电流超限）应如何处理？", "gold": ["PRO-007"], "type": "fault", "answer": "测量三相电压与绝缘电阻，绝缘低于 1 MΩ 时送修", "qid": "Q054"}
+{"q": "HY-B500 的皮带张紧检查周期是多少？", "gold": ["MAN-071"], "type": "fact", "answer": "3000 小时", "qid": "Q055"}
+{"q": "HY-B200 报故障码 EB08（频繁启停）应如何处理？", "gold": ["PRO-061"], "type": "fault", "answer": "将压力带放宽至 0.15 MPa 以上，核算储气罐容积", "qid": "Q056"}
+{"q": "HY-K110 的绝缘电阻复测周期是多少？", "gold": ["MAN-036"], "type": "fact", "answer": "18 个月", "qid": "Q057"}
+{"q": "HY-K75 的地脚螺栓紧固扭矩应为多少？", "gold": ["NOT-002"], "type": "fact", "answer": "120 N·m", "qid": "Q058"}
+{"q": "HY-B350 的联轴器螺栓紧固扭矩应为多少？", "gold": ["NOT-020"], "type": "fact", "answer": "70 N·m", "qid": "Q059"}
+{"q": "HY-K75 的端盖螺栓紧固扭矩应为多少？", "gold": ["NOT-005"], "type": "fact", "answer": "40 N·m", "qid": "Q060"}
+{"q": "按 V2.1 版手册，HY-K75 的油气分离滤芯更换周期是多少？", "gold": ["MAN-014"], "type": "version", "answer": "6000 小时", "qid": "Q061"}
+{"q": "按 V2.1 版手册，HY-K75 的绝缘电阻复测周期是多少？", "gold": ["MAN-018"], "type": "version", "answer": "12 个月", "qid": "Q062"}
+{"q": "按 V2.1 版手册，HY-B500 的绝缘电阻复测周期是多少？", "gold": ["MAN-066"], "type": "version", "answer": "18 个月", "qid": "Q063"}
+{"q": "HY-B350 的冷却液更换周期是多少？", "gold": ["MAN-058"], "type": "fact", "answer": "24 个月", "qid": "Q064"}
+{"q": "HY-B500 的空气滤芯清洁周期是多少？", "gold": ["MAN-069"], "type": "fact", "answer": "1500 小时", "qid": "Q065"}
+{"q": "HY-D90 的联轴器螺栓紧固扭矩应为多少？", "gold": ["NOT-031"], "type": "fact", "answer": "45 N·m", "qid": "Q066"}
+{"q": "HY-D200 的油气分离滤芯更换周期是多少？", "gold": ["MAN-104"], "type": "fact", "answer": "8000 小时", "qid": "Q067"}
+{"q": "HY-D200 的冷却液更换周期是多少？", "gold": ["MAN-106"], "type": "fact", "answer": "36 个月", "qid": "Q068"}
+{"q": "HY-D90 的地脚螺栓紧固扭矩应为多少？", "gold": ["NOT-025"], "type": "fact", "answer": "85 N·m", "qid": "Q069"}
+{"q": "HY-B500 的联轴器螺栓紧固扭矩应为多少？", "gold": ["NOT-021"], "type": "fact", "answer": "110 N·m", "qid": "Q070"}
+{"q": "HY-B200 报故障码 EB07（异常噪声）应如何处理？", "gold": ["PRO-060"], "type": "fault", "answer": "停机盘车确认异响位置，更换轴承或清理流道", "qid": "Q071"}
+{"q": "HY-K110 的冷却液更换周期是多少？", "gold": ["MAN-034"], "type": "fact", "answer": "36 个月", "qid": "Q072"}
+{"q": "HY-K55 的联轴器螺栓紧固扭矩应为多少？", "gold": ["NOT-007"], "type": "fact", "answer": "45 N·m", "qid": "Q073"}
+{"q": "HY-B350 的润滑油更换周期是多少？", "gold": ["MAN-055"], "type": "fact", "answer": "4000 小时", "qid": "Q074"}
+{"q": "HY-B350 的绝缘电阻复测周期是多少？", "gold": ["MAN-060"], "type": "fact", "answer": "12 个月", "qid": "Q075"}
+{"q": "HY-K55 的冷却液更换周期是多少？", "gold": ["MAN-010"], "type": "fact", "answer": "12 个月", "qid": "Q076"}
+{"q": "HY-K55 的绝缘电阻复测周期是多少？", "gold": ["MAN-012"], "type": "fact", "answer": "6 个月", "qid": "Q077"}
+{"q": "HY-D132 的法兰螺栓紧固扭矩应为多少？", "gold": ["NOT-035"], "type": "fact", "answer": "95 N·m", "qid": "Q078"}
+{"q": "按 V2.1 版手册，HY-B350 的润滑油更换周期是多少？", "gold": ["MAN-049"], "type": "version", "answer": "4000 小时", "qid": "Q079"}
+{"q": "按 V2.1 版手册，HY-D90 的冷却液更换周期是多少？", "gold": ["MAN-076"], "type": "version", "answer": "12 个月", "qid": "Q080"}
+{"q": "HY-D200 报故障码 ED06（压力建立缓慢）应如何处理？", "gold": ["PRO-087"], "type": "fault", "answer": "肥皂水检漏，修复后做保压测试", "qid": "Q081"}
+{"q": "HY-D90 报故障码 ED03（振动值超限）应如何处理？", "gold": ["PRO-073"], "type": "fault", "answer": "按对角顺序复紧地脚螺栓，重新对中至 0.05 mm 以内", "qid": "Q082"}
+{"q": "HY-B200 的皮带张紧检查周期是多少？", "gold": ["MAN-047"], "type": "fact", "answer": "1000 小时", "qid": "Q083"}
+{"q": "HY-B350 的地脚螺栓紧固扭矩应为多少？", "gold": ["NOT-014"], "type": "fact", "answer": "120 N·m", "qid": "Q084"}
+{"q": "HY-B350 的油气分离滤芯更换周期是多少？", "gold": ["MAN-056"], "type": "fact", "answer": "6000 小时", "qid": "Q085"}
+{"q": "按 V2.1 版手册，HY-K75 的空气滤芯清洁周期是多少？", "gold": ["MAN-015"], "type": "version", "answer": "1000 小时", "qid": "Q086"}
+{"q": "HY-K75 报故障码 EK01（排气温度过高）应如何处理？", "gold": ["PRO-002"], "type": "fault", "answer": "停机冷却后清理风道，补液至上下限之间，复测温度", "qid": "Q087"}
+{"q": "HY-K55 报故障码 EK01（排气温度过高）应如何处理？", "gold": ["PRO-004"], "type": "fault", "answer": "停机冷却后清理风道，补液至上下限之间，复测温度", "qid": "Q088"}
+{"q": "HY-D132 的润滑油更换周期是多少？", "gold": ["MAN-091"], "type": "fact", "answer": "4000 小时", "qid": "Q089"}
+{"q": "HY-B200 报故障码 EB05（通讯中断）应如何处理？", "gold": ["PRO-052"], "type": "fault", "answer": "检查终端电阻为 120 Ω，屏蔽层单端接地", "qid": "Q090"}
+{"q": "HY-B350 报故障码 EB04（油压低于下限）应如何处理？", "gold": ["PRO-046"], "type": "fault", "answer": "更换过滤器后复测，仍低于下限时拆检油泵", "qid": "Q091"}
+{"q": "HY-B200 的端盖螺栓紧固扭矩应为多少？", "gold": ["NOT-016"], "type": "fact", "answer": "25 N·m", "qid": "Q092"}
+{"q": "HY-B200 报故障码 EB07（异常噪声）应如何处理？", "gold": ["PRO-057"], "type": "fault", "answer": "停机盘车确认异响位置，更换轴承或清理流道", "qid": "Q093"}
+{"q": "HY-B500 的端盖螺栓紧固扭矩应为多少？", "gold": ["NOT-018"], "type": "fact", "answer": "65 N·m", "qid": "Q094"}
+{"q": "按 V2.1 版手册，HY-B200 的冷却液更换周期是多少？", "gold": ["MAN-040"], "type": "version", "answer": "12 个月", "qid": "Q095"}
+{"q": "按 V2.1 版手册，HY-D132 的绝缘电阻复测周期是多少？", "gold": ["MAN-090"], "type": "version", "answer": "12 个月", "qid": "Q096"}
+{"q": "按 V2.1 版手册，HY-B500 的油气分离滤芯更换周期是多少？", "gold": ["MAN-062"], "type": "version", "answer": "8000 小时", "qid": "Q097"}
+{"q": "按 V2.1 版手册，HY-B500 的皮带张紧检查周期是多少？", "gold": ["MAN-065"], "type": "version", "answer": "3000 小时", "qid": "Q098"}
+{"q": "按 V2.1 版手册，HY-D132 的油气分离滤芯更换周期是多少？", "gold": ["MAN-086"], "type": "version", "answer": "6000 小时", "qid": "Q099"}
+{"q": "HY-D200 报故障码 ED07（异常噪声）应如何处理？", "gold": ["PRO-091"], "type": "fault", "answer": "停机盘车确认异响位置，更换轴承或清理流道", "qid": "Q100"}
+{"q": "HY-K75 报故障码 EK07（异常噪声）应如何处理？", "gold": ["PRO-026"], "type": "fault", "answer": "停机盘车确认异响位置，更换轴承或清理流道", "qid": "Q101"}
+{"q": "HY-K75 的联轴器螺栓紧固扭矩应为多少？", "gold": ["NOT-008"], "type": "fact", "answer": "70 N·m", "qid": "Q102"}
+{"q": "HY-B350 的端盖螺栓紧固扭矩应为多少？", "gold": ["NOT-017"], "type": "fact", "answer": "40 N·m", "qid": "Q103"}
+{"q": "按 V2.1 版手册，HY-D200 的冷却液更换周期是多少？", "gold": ["MAN-100"], "type": "version", "answer": "36 个月", "qid": "Q104"}
+{"q": "HY-B200 的联轴器螺栓紧固扭矩应为多少？", "gold": ["NOT-019"], "type": "fact", "answer": "45 N·m", "qid": "Q105"}
+{"q": "HY-B200 报故障码 EB06（压力建立缓慢）应如何处理？", "gold": ["PRO-053"], "type": "fault", "answer": "肥皂水检漏，修复后做保压测试", "qid": "Q106"}
+{"q": "按 V2.1 版手册，HY-K55 的油气分离滤芯更换周期是多少？", "gold": ["MAN-002"], "type": "version", "answer": "3000 小时", "qid": "Q107"}
+{"q": "HY-K55 的法兰螺栓紧固扭矩应为多少？", "gold": ["NOT-010"], "type": "fact", "answer": "60 N·m", "qid": "Q108"}
+{"q": "HY-B200 的法兰螺栓紧固扭矩应为多少？", "gold": ["NOT-022"], "type": "fact", "answer": "60 N·m", "qid": "Q109"}
+{"q": "HY-K75 的法兰螺栓紧固扭矩应为多少？", "gold": ["NOT-011"], "type": "fact", "answer": "95 N·m", "qid": "Q110"}
+{"q": "HY-K110 报故障码 EK01（排气温度过高）应如何处理？", "gold": ["PRO-003"], "type": "fault", "answer": "停机冷却后清理风道，补液至上下限之间，复测温度", "qid": "Q111"}
+{"q": "HY-B350 报故障码 EB03（振动值超限）应如何处理？", "gold": ["PRO-042"], "type": "fault", "answer": "按对角顺序复紧地脚螺栓，重新对中至 0.05 mm 以内", "qid": "Q112"}
+{"q": "HY-K55 的端盖螺栓紧固扭矩应为多少？", "gold": ["NOT-004"], "type": "fact", "answer": "25 N·m", "qid": "Q113"}
+{"q": "HY-K55 报故障码 EK05（通讯中断）应如何处理？", "gold": ["PRO-020"], "type": "fault", "answer": "检查终端电阻为 120 Ω，屏蔽层单端接地", "qid": "Q114"}
+{"q": "按 V2.1 版手册，HY-D132 的润滑油更换周期是多少？", "gold": ["MAN-085"], "type": "version", "answer": "4000 小时", "qid": "Q115"}
+{"q": "HY-D90 的端盖螺栓紧固扭矩应为多少？", "gold": ["NOT-028"], "type": "fact", "answer": "25 N·m", "qid": "Q116"}
+{"q": "HY-K75 报故障码 EK08（频繁启停）应如何处理？", "gold": ["PRO-030"], "type": "fault", "answer": "将压力带放宽至 0.15 MPa 以上，核算储气罐容积", "qid": "Q117"}
+{"q": "HY-D200 报故障码 ED02（启动电流超限）应如何处理？", "gold": ["PRO-071"], "type": "fault", "answer": "测量三相电压与绝缘电阻，绝缘低于 1 MΩ 时送修", "qid": "Q118"}
+{"q": "HY-B200 的空气滤芯清洁周期是多少？", "gold": ["MAN-045"], "type": "fact", "answer": "500 小时", "qid": "Q119"}
+{"q": "HY-D90 的空气滤芯清洁周期是多少？", "gold": ["MAN-081"], "type": "fact", "answer": "500 小时", "qid": "Q120"}

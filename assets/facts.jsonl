@@ -1,0 +1,240 @@
+{"kind": "maint", "product": "HY-K55", "item": "润滑油更换", "value": 2000, "unit": "小时", "version": "V2.1", "section": "第1节", "doc_id": "MAN-001"}
+{"kind": "maint", "product": "HY-K55", "item": "油气分离滤芯更换", "value": 3000, "unit": "小时", "version": "V2.1", "section": "第2节", "doc_id": "MAN-002"}
+{"kind": "maint", "product": "HY-K55", "item": "空气滤芯清洁", "value": 500, "unit": "小时", "version": "V2.1", "section": "第3节", "doc_id": "MAN-003"}
+{"kind": "maint", "product": "HY-K55", "item": "冷却液更换", "value": 12, "unit": "个月", "version": "V2.1", "section": "第4节", "doc_id": "MAN-004"}
+{"kind": "maint", "product": "HY-K55", "item": "皮带张紧检查", "value": 1000, "unit": "小时", "version": "V2.1", "section": "第5节", "doc_id": "MAN-005"}
+{"kind": "maint", "product": "HY-K55", "item": "绝缘电阻复测", "value": 6, "unit": "个月", "version": "V2.1", "section": "第6节", "doc_id": "MAN-006"}
+{"kind": "maint", "product": "HY-K55", "item": "润滑油更换", "value": 2000, "unit": "小时", "version": "V3.0", "section": "第1节", "doc_id": "MAN-007"}
+{"kind": "maint", "product": "HY-K55", "item": "油气分离滤芯更换", "value": 3000, "unit": "小时", "version": "V3.0", "section": "第2节", "doc_id": "MAN-008"}
+{"kind": "maint", "product": "HY-K55", "item": "空气滤芯清洁", "value": 500, "unit": "小时", "version": "V3.0", "section": "第3节", "doc_id": "MAN-009"}
+{"kind": "maint", "product": "HY-K55", "item": "冷却液更换", "value": 12, "unit": "个月", "version": "V3.0", "section": "第4节", "doc_id": "MAN-010"}
+{"kind": "maint", "product": "HY-K55", "item": "皮带张紧检查", "value": 1000, "unit": "小时", "version": "V3.0", "section": "第5节", "doc_id": "MAN-011"}
+{"kind": "maint", "product": "HY-K55", "item": "绝缘电阻复测", "value": 6, "unit": "个月", "version": "V3.0", "section": "第6节", "doc_id": "MAN-012"}
+{"kind": "maint", "product": "HY-K75", "item": "润滑油更换", "value": 4000, "unit": "小时", "version": "V2.1", "section": "第1节", "doc_id": "MAN-013"}
+{"kind": "maint", "product": "HY-K75", "item": "油气分离滤芯更换", "value": 6000, "unit": "小时", "version": "V2.1", "section": "第2节", "doc_id": "MAN-014"}
+{"kind": "maint", "product": "HY-K75", "item": "空气滤芯清洁", "value": 1000, "unit": "小时", "version": "V2.1", "section": "第3节", "doc_id": "MAN-015"}
+{"kind": "maint", "product": "HY-K75", "item": "冷却液更换", "value": 24, "unit": "个月", "version": "V2.1", "section": "第4节", "doc_id": "MAN-016"}
+{"kind": "maint", "product": "HY-K75", "item": "皮带张紧检查", "value": 2000, "unit": "小时", "version": "V2.1", "section": "第5节", "doc_id": "MAN-017"}
+{"kind": "maint", "product": "HY-K75", "item": "绝缘电阻复测", "value": 12, "unit": "个月", "version": "V2.1", "section": "第6节", "doc_id": "MAN-018"}
+{"kind": "maint", "product": "HY-K75", "item": "润滑油更换", "value": 4000, "unit": "小时", "version": "V3.0", "section": "第1节", "doc_id": "MAN-019"}
+{"kind": "maint", "product": "HY-K75", "item": "油气分离滤芯更换", "value": 6000, "unit": "小时", "version": "V3.0", "section": "第2节", "doc_id": "MAN-020"}
+{"kind": "maint", "product": "HY-K75", "item": "空气滤芯清洁", "value": 1000, "unit": "小时", "version": "V3.0", "section": "第3节", "doc_id": "MAN-021"}
+{"kind": "maint", "product": "HY-K75", "item": "冷却液更换", "value": 24, "unit": "个月", "version": "V3.0", "section": "第4节", "doc_id": "MAN-022"}
+{"kind": "maint", "product": "HY-K75", "item": "皮带张紧检查", "value": 2000, "unit": "小时", "version": "V3.0", "section": "第5节", "doc_id": "MAN-023"}
+{"kind": "maint", "product": "HY-K75", "item": "绝缘电阻复测", "value": 12, "unit": "个月", "version": "V3.0", "section": "第6节", "doc_id": "MAN-024"}
+{"kind": "maint", "product": "HY-K110", "item": "润滑油更换", "value": 6000, "unit": "小时", "version": "V2.1", "section": "第1节", "doc_id": "MAN-025"}
+{"kind": "maint", "product": "HY-K110", "item": "油气分离滤芯更换", "value": 8000, "unit": "小时", "version": "V2.1", "section": "第2节", "doc_id": "MAN-026"}
+{"kind": "maint", "product": "HY-K110", "item": "空气滤芯清洁", "value": 1500, "unit": "小时", "version": "V2.1", "section": "第3节", "doc_id": "MAN-027"}
+{"kind": "maint", "product": "HY-K110", "item": "冷却液更换", "value": 36, "unit": "个月", "version": "V2.1", "section": "第4节", "doc_id": "MAN-028"}
+{"kind": "maint", "product": "HY-K110", "item": "皮带张紧检查", "value": 3000, "unit": "小时", "version": "V2.1", "section": "第5节", "doc_id": "MAN-029"}
+{"kind": "maint", "product": "HY-K110", "item": "绝缘电阻复测", "value": 18, "unit": "个月", "version": "V2.1", "section": "第6节", "doc_id": "MAN-030"}
+{"kind": "maint", "product": "HY-K110", "item": "润滑油更换", "value": 6000, "unit": "小时", "version": "V3.0", "section": "第1节", "doc_id": "MAN-031"}
+{"kind": "maint", "product": "HY-K110", "item": "油气分离滤芯更换", "value": 8000, "unit": "小时", "version": "V3.0", "section": "第2节", "doc_id": "MAN-032"}
+{"kind": "maint", "product": "HY-K110", "item": "空气滤芯清洁", "value": 1500, "unit": "小时", "version": "V3.0", "section": "第3节", "doc_id": "MAN-033"}
+{"kind": "maint", "product": "HY-K110", "item": "冷却液更换", "value": 36, "unit": "个月", "version": "V3.0", "section": "第4节", "doc_id": "MAN-034"}
+{"kind": "maint", "product": "HY-K110", "item": "皮带张紧检查", "value": 3000, "unit": "小时", "version": "V3.0", "section": "第5节", "doc_id": "MAN-035"}
+{"kind": "maint", "product": "HY-K110", "item": "绝缘电阻复测", "value": 18, "unit": "个月", "version": "V3.0", "section": "第6节", "doc_id": "MAN-036"}
+{"kind": "maint", "product": "HY-B200", "item": "润滑油更换", "value": 2000, "unit": "小时", "version": "V2.1", "section": "第1节", "doc_id": "MAN-037"}
+{"kind": "maint", "product": "HY-B200", "item": "油气分离滤芯更换", "value": 3000, "unit": "小时", "version": "V2.1", "section": "第2节", "doc_id": "MAN-038"}
+{"kind": "maint", "product": "HY-B200", "item": "空气滤芯清洁", "value": 500, "unit": "小时", "version": "V2.1", "section": "第3节", "doc_id": "MAN-039"}
+{"kind": "maint", "product": "HY-B200", "item": "冷却液更换", "value": 12, "unit": "个月", "version": "V2.1", "section": "第4节", "doc_id": "MAN-040"}
+{"kind": "maint", "product": "HY-B200", "item": "皮带张紧检查", "value": 1000, "unit": "小时", "version": "V2.1", "section": "第5节", "doc_id": "MAN-041"}
+{"kind": "maint", "product": "HY-B200", "item": "绝缘电阻复测", "value": 6, "unit": "个月", "version": "V2.1", "section": "第6节", "doc_id": "MAN-042"}
+{"kind": "maint", "product": "HY-B200", "item": "润滑油更换", "value": 2000, "unit": "小时", "version": "V3.0", "section": "第1节", "doc_id": "MAN-043"}
+{"kind": "maint", "product": "HY-B200", "item": "油气分离滤芯更换", "value": 3000, "unit": "小时", "version": "V3.0", "section": "第2节", "doc_id": "MAN-044"}
+{"kind": "maint", "product": "HY-B200", "item": "空气滤芯清洁", "value": 500, "unit": "小时", "version": "V3.0", "section": "第3节", "doc_id": "MAN-045"}
+{"kind": "maint", "product": "HY-B200", "item": "冷却液更换", "value": 12, "unit": "个月", "version": "V3.0", "section": "第4节", "doc_id": "MAN-046"}
+{"kind": "maint", "product": "HY-B200", "item": "皮带张紧检查", "value": 1000, "unit": "小时", "version": "V3.0", "section": "第5节", "doc_id": "MAN-047"}
+{"kind": "maint", "product": "HY-B200", "item": "绝缘电阻复测", "value": 6, "unit": "个月", "version": "V3.0", "section": "第6节", "doc_id": "MAN-048"}
+{"kind": "maint", "product": "HY-B350", "item": "润滑油更换", "value": 4000, "unit": "小时", "version": "V2.1", "section": "第1节", "doc_id": "MAN-049"}
+{"kind": "maint", "product": "HY-B350", "item": "油气分离滤芯更换", "value": 6000, "unit": "小时", "version": "V2.1", "section": "第2节", "doc_id": "MAN-050"}
+{"kind": "maint", "product": "HY-B350", "item": "空气滤芯清洁", "value": 1000, "unit": "小时", "version": "V2.1", "section": "第3节", "doc_id": "MAN-051"}
+{"kind": "maint", "product": "HY-B350", "item": "冷却液更换", "value": 24, "unit": "个月", "version": "V2.1", "section": "第4节", "doc_id": "MAN-052"}
+{"kind": "maint", "product": "HY-B350", "item": "皮带张紧检查", "value": 2000, "unit": "小时", "version": "V2.1", "section": "第5节", "doc_id": "MAN-053"}
+{"kind": "maint", "product": "HY-B350", "item": "绝缘电阻复测", "value": 12, "unit": "个月", "version": "V2.1", "section": "第6节", "doc_id": "MAN-054"}
+{"kind": "maint", "product": "HY-B350", "item": "润滑油更换", "value": 4000, "unit": "小时", "version": "V3.0", "section": "第1节", "doc_id": "MAN-055"}
+{"kind": "maint", "product": "HY-B350", "item": "油气分离滤芯更换", "value": 6000, "unit": "小时", "version": "V3.0", "section": "第2节", "doc_id": "MAN-056"}
+{"kind": "maint", "product": "HY-B350", "item": "空气滤芯清洁", "value": 1000, "unit": "小时", "version": "V3.0", "section": "第3节", "doc_id": "MAN-057"}
+{"kind": "maint", "product": "HY-B350", "item": "冷却液更换", "value": 24, "unit": "个月", "version": "V3.0", "section": "第4节", "doc_id": "MAN-058"}
+{"kind": "maint", "product": "HY-B350", "item": "皮带张紧检查", "value": 2000, "unit": "小时", "version": "V3.0", "section": "第5节", "doc_id": "MAN-059"}
+{"kind": "maint", "product": "HY-B350", "item": "绝缘电阻复测", "value": 12, "unit": "个月", "version": "V3.0", "section": "第6节", "doc_id": "MAN-060"}
+{"kind": "maint", "product": "HY-B500", "item": "润滑油更换", "value": 6000, "unit": "小时", "version": "V2.1", "section": "第1节", "doc_id": "MAN-061"}
+{"kind": "maint", "product": "HY-B500", "item": "油气分离滤芯更换", "value": 8000, "unit": "小时", "version": "V2.1", "section": "第2节", "doc_id": "MAN-062"}
+{"kind": "maint", "product": "HY-B500", "item": "空气滤芯清洁", "value": 1500, "unit": "小时", "version": "V2.1", "section": "第3节", "doc_id": "MAN-063"}
+{"kind": "maint", "product": "HY-B500", "item": "冷却液更换", "value": 36, "unit": "个月", "version": "V2.1", "section": "第4节", "doc_id": "MAN-064"}
+{"kind": "maint", "product": "HY-B500", "item": "皮带张紧检查", "value": 3000, "unit": "小时", "version": "V2.1", "section": "第5节", "doc_id": "MAN-065"}
+{"kind": "maint", "product": "HY-B500", "item": "绝缘电阻复测", "value": 18, "unit": "个月", "version": "V2.1", "section": "第6节", "doc_id": "MAN-066"}
+{"kind": "maint", "product": "HY-B500", "item": "润滑油更换", "value": 6000, "unit": "小时", "version": "V3.0", "section": "第1节", "doc_id": "MAN-067"}
+{"kind": "maint", "product": "HY-B500", "item": "油气分离滤芯更换", "value": 8000, "unit": "小时", "version": "V3.0", "section": "第2节", "doc_id": "MAN-068"}
+{"kind": "maint", "product": "HY-B500", "item": "空气滤芯清洁", "value": 1500, "unit": "小时", "version": "V3.0", "section": "第3节", "doc_id": "MAN-069"}
+{"kind": "maint", "product": "HY-B500", "item": "冷却液更换", "value": 36, "unit": "个月", "version": "V3.0", "section": "第4节", "doc_id": "MAN-070"}
+{"kind": "maint", "product": "HY-B500", "item": "皮带张紧检查", "value": 3000, "unit": "小时", "version": "V3.0", "section": "第5节", "doc_id": "MAN-071"}
+{"kind": "maint", "product": "HY-B500", "item": "绝缘电阻复测", "value": 18, "unit": "个月", "version": "V3.0", "section": "第6节", "doc_id": "MAN-072"}
+{"kind": "maint", "product": "HY-D90", "item": "润滑油更换", "value": 2000, "unit": "小时", "version": "V2.1", "section": "第1节", "doc_id": "MAN-073"}
+{"kind": "maint", "product": "HY-D90", "item": "油气分离滤芯更换", "value": 3000, "unit": "小时", "version": "V2.1", "section": "第2节", "doc_id": "MAN-074"}
+{"kind": "maint", "product": "HY-D90", "item": "空气滤芯清洁", "value": 500, "unit": "小时", "version": "V2.1", "section": "第3节", "doc_id": "MAN-075"}
+{"kind": "maint", "product": "HY-D90", "item": "冷却液更换", "value": 12, "unit": "个月", "version": "V2.1", "section": "第4节", "doc_id": "MAN-076"}
+{"kind": "maint", "product": "HY-D90", "item": "皮带张紧检查", "value": 1000, "unit": "小时", "version": "V2.1", "section": "第5节", "doc_id": "MAN-077"}
+{"kind": "maint", "product": "HY-D90", "item": "绝缘电阻复测", "value": 6, "unit": "个月", "version": "V2.1", "section": "第6节", "doc_id": "MAN-078"}
+{"kind": "maint", "product": "HY-D90", "item": "润滑油更换", "value": 2000, "unit": "小时", "version": "V3.0", "section": "第1节", "doc_id": "MAN-079"}
+{"kind": "maint", "product": "HY-D90", "item": "油气分离滤芯更换", "value": 3000, "unit": "小时", "version": "V3.0", "section": "第2节", "doc_id": "MAN-080"}
+{"kind": "maint", "product": "HY-D90", "item": "空气滤芯清洁", "value": 500, "unit": "小时", "version": "V3.0", "section": "第3节", "doc_id": "MAN-081"}
+{"kind": "maint", "product": "HY-D90", "item": "冷却液更换", "value": 12, "unit": "个月", "version": "V3.0", "section": "第4节", "doc_id": "MAN-082"}
+{"kind": "maint", "product": "HY-D90", "item": "皮带张紧检查", "value": 1000, "unit": "小时", "version": "V3.0", "section": "第5节", "doc_id": "MAN-083"}
+{"kind": "maint", "product": "HY-D90", "item": "绝缘电阻复测", "value": 6, "unit": "个月", "version": "V3.0", "section": "第6节", "doc_id": "MAN-084"}
+{"kind": "maint", "product": "HY-D132", "item": "润滑油更换", "value": 4000, "unit": "小时", "version": "V2.1", "section": "第1节", "doc_id": "MAN-085"}
+{"kind": "maint", "product": "HY-D132", "item": "油气分离滤芯更换", "value": 6000, "unit": "小时", "version": "V2.1", "section": "第2节", "doc_id": "MAN-086"}
+{"kind": "maint", "product": "HY-D132", "item": "空气滤芯清洁", "value": 1000, "unit": "小时", "version": "V2.1", "section": "第3节", "doc_id": "MAN-087"}
+{"kind": "maint", "product": "HY-D132", "item": "冷却液更换", "value": 24, "unit": "个月", "version": "V2.1", "section": "第4节", "doc_id": "MAN-088"}
+{"kind": "maint", "product": "HY-D132", "item": "皮带张紧检查", "value": 2000, "unit": "小时", "version": "V2.1", "section": "第5节", "doc_id": "MAN-089"}
+{"kind": "maint", "product": "HY-D132", "item": "绝缘电阻复测", "value": 12, "unit": "个月", "version": "V2.1", "section": "第6节", "doc_id": "MAN-090"}
+{"kind": "maint", "product": "HY-D132", "item": "润滑油更换", "value": 4000, "unit": "小时", "version": "V3.0", "section": "第1节", "doc_id": "MAN-091"}
+{"kind": "maint", "product": "HY-D132", "item": "油气分离滤芯更换", "value": 6000, "unit": "小时", "version": "V3.0", "section": "第2节", "doc_id": "MAN-092"}
+{"kind": "maint", "product": "HY-D132", "item": "空气滤芯清洁", "value": 1000, "unit": "小时", "version": "V3.0", "section": "第3节", "doc_id": "MAN-093"}
+{"kind": "maint", "product": "HY-D132", "item": "冷却液更换", "value": 24, "unit": "个月", "version": "V3.0", "section": "第4节", "doc_id": "MAN-094"}
+{"kind": "maint", "product": "HY-D132", "item": "皮带张紧检查", "value": 2000, "unit": "小时", "version": "V3.0", "section": "第5节", "doc_id": "MAN-095"}
+{"kind": "maint", "product": "HY-D132", "item": "绝缘电阻复测", "value": 12, "unit": "个月", "version": "V3.0", "section": "第6节", "doc_id": "MAN-096"}
+{"kind": "maint", "product": "HY-D200", "item": "润滑油更换", "value": 6000, "unit": "小时", "version": "V2.1", "section": "第1节", "doc_id": "MAN-097"}
+{"kind": "maint", "product": "HY-D200", "item": "油气分离滤芯更换", "value": 8000, "unit": "小时", "version": "V2.1", "section": "第2节", "doc_id": "MAN-098"}
+{"kind": "maint", "product": "HY-D200", "item": "空气滤芯清洁", "value": 1500, "unit": "小时", "version": "V2.1", "section": "第3节", "doc_id": "MAN-099"}
+{"kind": "maint", "product": "HY-D200", "item": "冷却液更换", "value": 36, "unit": "个月", "version": "V2.1", "section": "第4节", "doc_id": "MAN-100"}
+{"kind": "maint", "product": "HY-D200", "item": "皮带张紧检查", "value": 3000, "unit": "小时", "version": "V2.1", "section": "第5节", "doc_id": "MAN-101"}
+{"kind": "maint", "product": "HY-D200", "item": "绝缘电阻复测", "value": 18, "unit": "个月", "version": "V2.1", "section": "第6节", "doc_id": "MAN-102"}
+{"kind": "maint", "product": "HY-D200", "item": "润滑油更换", "value": 6000, "unit": "小时", "version": "V3.0", "section": "第1节", "doc_id": "MAN-103"}
+{"kind": "maint", "product": "HY-D200", "item": "油气分离滤芯更换", "value": 8000, "unit": "小时", "version": "V3.0", "section": "第2节", "doc_id": "MAN-104"}
+{"kind": "maint", "product": "HY-D200", "item": "空气滤芯清洁", "value": 1500, "unit": "小时", "version": "V3.0", "section": "第3节", "doc_id": "MAN-105"}
+{"kind": "maint", "product": "HY-D200", "item": "冷却液更换", "value": 36, "unit": "个月", "version": "V3.0", "section": "第4节", "doc_id": "MAN-106"}
+{"kind": "maint", "product": "HY-D200", "item": "皮带张紧检查", "value": 3000, "unit": "小时", "version": "V3.0", "section": "第5节", "doc_id": "MAN-107"}
+{"kind": "maint", "product": "HY-D200", "item": "绝缘电阻复测", "value": 18, "unit": "个月", "version": "V3.0", "section": "第6节", "doc_id": "MAN-108"}
+{"kind": "fault", "product": "HY-K55", "code": "EK01", "name": "排气温度过高", "cause": "冷却风道积尘或冷却液液位低于下限", "fix": "停机冷却后清理风道，补液至上下限之间，复测温度", "doc_id": "PRO-001"}
+{"kind": "fault", "product": "HY-K75", "code": "EK01", "name": "排气温度过高", "cause": "冷却风道积尘或冷却液液位低于下限", "fix": "停机冷却后清理风道，补液至上下限之间，复测温度", "doc_id": "PRO-002"}
+{"kind": "fault", "product": "HY-K110", "code": "EK01", "name": "排气温度过高", "cause": "冷却风道积尘或冷却液液位低于下限", "fix": "停机冷却后清理风道，补液至上下限之间，复测温度", "doc_id": "PRO-003"}
+{"kind": "fault", "product": "HY-K55", "code": "EK01", "name": "排气温度过高", "cause": "冷却风道积尘或冷却液液位低于下限", "fix": "停机冷却后清理风道，补液至上下限之间，复测温度", "doc_id": "PRO-004"}
+{"kind": "fault", "product": "HY-K55", "code": "EK02", "name": "启动电流超限", "cause": "电源电压低于额定值 10% 或绕组绝缘下降", "fix": "测量三相电压与绝缘电阻，绝缘低于 1 MΩ 时送修", "doc_id": "PRO-005"}
+{"kind": "fault", "product": "HY-K75", "code": "EK02", "name": "启动电流超限", "cause": "电源电压低于额定值 10% 或绕组绝缘下降", "fix": "测量三相电压与绝缘电阻，绝缘低于 1 MΩ 时送修", "doc_id": "PRO-006"}
+{"kind": "fault", "product": "HY-K110", "code": "EK02", "name": "启动电流超限", "cause": "电源电压低于额定值 10% 或绕组绝缘下降", "fix": "测量三相电压与绝缘电阻，绝缘低于 1 MΩ 时送修", "doc_id": "PRO-007"}
+{"kind": "fault", "product": "HY-K55", "code": "EK02", "name": "启动电流超限", "cause": "电源电压低于额定值 10% 或绕组绝缘下降", "fix": "测量三相电压与绝缘电阻，绝缘低于 1 MΩ 时送修", "doc_id": "PRO-008"}
+{"kind": "fault", "product": "HY-K55", "code": "EK03", "name": "振动值超限", "cause": "地脚螺栓松动或联轴器对中偏差超过 0.1 mm", "fix": "按对角顺序复紧地脚螺栓，重新对中至 0.05 mm 以内", "doc_id": "PRO-009"}
+{"kind": "fault", "product": "HY-K75", "code": "EK03", "name": "振动值超限", "cause": "地脚螺栓松动或联轴器对中偏差超过 0.1 mm", "fix": "按对角顺序复紧地脚螺栓，重新对中至 0.05 mm 以内", "doc_id": "PRO-010"}
+{"kind": "fault", "product": "HY-K110", "code": "EK03", "name": "振动值超限", "cause": "地脚螺栓松动或联轴器对中偏差超过 0.1 mm", "fix": "按对角顺序复紧地脚螺栓，重新对中至 0.05 mm 以内", "doc_id": "PRO-011"}
+{"kind": "fault", "product": "HY-K55", "code": "EK03", "name": "振动值超限", "cause": "地脚螺栓松动或联轴器对中偏差超过 0.1 mm", "fix": "按对角顺序复紧地脚螺栓，重新对中至 0.05 mm 以内", "doc_id": "PRO-012"}
+{"kind": "fault", "product": "HY-K55", "code": "EK04", "name": "油压低于下限", "cause": "油路过滤器堵塞或油泵磨损", "fix": "更换过滤器后复测，仍低于下限时拆检油泵", "doc_id": "PRO-013"}
+{"kind": "fault", "product": "HY-K75", "code": "EK04", "name": "油压低于下限", "cause": "油路过滤器堵塞或油泵磨损", "fix": "更换过滤器后复测，仍低于下限时拆检油泵", "doc_id": "PRO-014"}
+{"kind": "fault", "product": "HY-K110", "code": "EK04", "name": "油压低于下限", "cause": "油路过滤器堵塞或油泵磨损", "fix": "更换过滤器后复测，仍低于下限时拆检油泵", "doc_id": "PRO-015"}
+{"kind": "fault", "product": "HY-K55", "code": "EK04", "name": "油压低于下限", "cause": "油路过滤器堵塞或油泵磨损", "fix": "更换过滤器后复测，仍低于下限时拆检油泵", "doc_id": "PRO-016"}
+{"kind": "fault", "product": "HY-K55", "code": "EK05", "name": "通讯中断", "cause": "总线终端电阻缺失或线缆屏蔽层接地不良", "fix": "检查终端电阻为 120 Ω，屏蔽层单端接地", "doc_id": "PRO-017"}
+{"kind": "fault", "product": "HY-K75", "code": "EK05", "name": "通讯中断", "cause": "总线终端电阻缺失或线缆屏蔽层接地不良", "fix": "检查终端电阻为 120 Ω，屏蔽层单端接地", "doc_id": "PRO-018"}
+{"kind": "fault", "product": "HY-K110", "code": "EK05", "name": "通讯中断", "cause": "总线终端电阻缺失或线缆屏蔽层接地不良", "fix": "检查终端电阻为 120 Ω，屏蔽层单端接地", "doc_id": "PRO-019"}
+{"kind": "fault", "product": "HY-K55", "code": "EK05", "name": "通讯中断", "cause": "总线终端电阻缺失或线缆屏蔽层接地不良", "fix": "检查终端电阻为 120 Ω，屏蔽层单端接地", "doc_id": "PRO-020"}
+{"kind": "fault", "product": "HY-K55", "code": "EK06", "name": "压力建立缓慢", "cause": "进气阀开度不足或管路泄漏", "fix": "肥皂水检漏，修复后做保压测试", "doc_id": "PRO-021"}
+{"kind": "fault", "product": "HY-K75", "code": "EK06", "name": "压力建立缓慢", "cause": "进气阀开度不足或管路泄漏", "fix": "肥皂水检漏，修复后做保压测试", "doc_id": "PRO-022"}
+{"kind": "fault", "product": "HY-K110", "code": "EK06", "name": "压力建立缓慢", "cause": "进气阀开度不足或管路泄漏", "fix": "肥皂水检漏，修复后做保压测试", "doc_id": "PRO-023"}
+{"kind": "fault", "product": "HY-K55", "code": "EK06", "name": "压力建立缓慢", "cause": "进气阀开度不足或管路泄漏", "fix": "肥皂水检漏，修复后做保压测试", "doc_id": "PRO-024"}
+{"kind": "fault", "product": "HY-K55", "code": "EK07", "name": "异常噪声", "cause": "轴承游隙超标或异物进入流道", "fix": "停机盘车确认异响位置，更换轴承或清理流道", "doc_id": "PRO-025"}
+{"kind": "fault", "product": "HY-K75", "code": "EK07", "name": "异常噪声", "cause": "轴承游隙超标或异物进入流道", "fix": "停机盘车确认异响位置，更换轴承或清理流道", "doc_id": "PRO-026"}
+{"kind": "fault", "product": "HY-K110", "code": "EK07", "name": "异常噪声", "cause": "轴承游隙超标或异物进入流道", "fix": "停机盘车确认异响位置，更换轴承或清理流道", "doc_id": "PRO-027"}
+{"kind": "fault", "product": "HY-K55", "code": "EK07", "name": "异常噪声", "cause": "轴承游隙超标或异物进入流道", "fix": "停机盘车确认异响位置，更换轴承或清理流道", "doc_id": "PRO-028"}
+{"kind": "fault", "product": "HY-K55", "code": "EK08", "name": "频繁启停", "cause": "压力带设置过窄或储气罐容积不足", "fix": "将压力带放宽至 0.15 MPa 以上，核算储气罐容积", "doc_id": "PRO-029"}
+{"kind": "fault", "product": "HY-K75", "code": "EK08", "name": "频繁启停", "cause": "压力带设置过窄或储气罐容积不足", "fix": "将压力带放宽至 0.15 MPa 以上，核算储气罐容积", "doc_id": "PRO-030"}
+{"kind": "fault", "product": "HY-K110", "code": "EK08", "name": "频繁启停", "cause": "压力带设置过窄或储气罐容积不足", "fix": "将压力带放宽至 0.15 MPa 以上，核算储气罐容积", "doc_id": "PRO-031"}
+{"kind": "fault", "product": "HY-K55", "code": "EK08", "name": "频繁启停", "cause": "压力带设置过窄或储气罐容积不足", "fix": "将压力带放宽至 0.15 MPa 以上，核算储气罐容积", "doc_id": "PRO-032"}
+{"kind": "fault", "product": "HY-B200", "code": "EB01", "name": "排气温度过高", "cause": "冷却风道积尘或冷却液液位低于下限", "fix": "停机冷却后清理风道，补液至上下限之间，复测温度", "doc_id": "PRO-033"}
+{"kind": "fault", "product": "HY-B350", "code": "EB01", "name": "排气温度过高", "cause": "冷却风道积尘或冷却液液位低于下限", "fix": "停机冷却后清理风道，补液至上下限之间，复测温度", "doc_id": "PRO-034"}
+{"kind": "fault", "product": "HY-B500", "code": "EB01", "name": "排气温度过高", "cause": "冷却风道积尘或冷却液液位低于下限", "fix": "停机冷却后清理风道，补液至上下限之间，复测温度", "doc_id": "PRO-035"}
+{"kind": "fault", "product": "HY-B200", "code": "EB01", "name": "排气温度过高", "cause": "冷却风道积尘或冷却液液位低于下限", "fix": "停机冷却后清理风道，补液至上下限之间，复测温度", "doc_id": "PRO-036"}
+{"kind": "fault", "product": "HY-B200", "code": "EB02", "name": "启动电流超限", "cause": "电源电压低于额定值 10% 或绕组绝缘下降", "fix": "测量三相电压与绝缘电阻，绝缘低于 1 MΩ 时送修", "doc_id": "PRO-037"}
+{"kind": "fault", "product": "HY-B350", "code": "EB02", "name": "启动电流超限", "cause": "电源电压低于额定值 10% 或绕组绝缘下降", "fix": "测量三相电压与绝缘电阻，绝缘低于 1 MΩ 时送修", "doc_id": "PRO-038"}
+{"kind": "fault", "product": "HY-B500", "code": "EB02", "name": "启动电流超限", "cause": "电源电压低于额定值 10% 或绕组绝缘下降", "fix": "测量三相电压与绝缘电阻，绝缘低于 1 MΩ 时送修", "doc_id": "PRO-039"}
+{"kind": "fault", "product": "HY-B200", "code": "EB02", "name": "启动电流超限", "cause": "电源电压低于额定值 10% 或绕组绝缘下降", "fix": "测量三相电压与绝缘电阻，绝缘低于 1 MΩ 时送修", "doc_id": "PRO-040"}
+{"kind": "fault", "product": "HY-B200", "code": "EB03", "name": "振动值超限", "cause": "地脚螺栓松动或联轴器对中偏差超过 0.1 mm", "fix": "按对角顺序复紧地脚螺栓，重新对中至 0.05 mm 以内", "doc_id": "PRO-041"}
+{"kind": "fault", "product": "HY-B350", "code": "EB03", "name": "振动值超限", "cause": "地脚螺栓松动或联轴器对中偏差超过 0.1 mm", "fix": "按对角顺序复紧地脚螺栓，重新对中至 0.05 mm 以内", "doc_id": "PRO-042"}
+{"kind": "fault", "product": "HY-B500", "code": "EB03", "name": "振动值超限", "cause": "地脚螺栓松动或联轴器对中偏差超过 0.1 mm", "fix": "按对角顺序复紧地脚螺栓，重新对中至 0.05 mm 以内", "doc_id": "PRO-043"}
+{"kind": "fault", "product": "HY-B200", "code": "EB03", "name": "振动值超限", "cause": "地脚螺栓松动或联轴器对中偏差超过 0.1 mm", "fix": "按对角顺序复紧地脚螺栓，重新对中至 0.05 mm 以内", "doc_id": "PRO-044"}
+{"kind": "fault", "product": "HY-B200", "code": "EB04", "name": "油压低于下限", "cause": "油路过滤器堵塞或油泵磨损", "fix": "更换过滤器后复测，仍低于下限时拆检油泵", "doc_id": "PRO-045"}
+{"kind": "fault", "product": "HY-B350", "code": "EB04", "name": "油压低于下限", "cause": "油路过滤器堵塞或油泵磨损", "fix": "更换过滤器后复测，仍低于下限时拆检油泵", "doc_id": "PRO-046"}
+{"kind": "fault", "product": "HY-B500", "code": "EB04", "name": "油压低于下限", "cause": "油路过滤器堵塞或油泵磨损", "fix": "更换过滤器后复测，仍低于下限时拆检油泵", "doc_id": "PRO-047"}
+{"kind": "fault", "product": "HY-B200", "code": "EB04", "name": "油压低于下限", "cause": "油路过滤器堵塞或油泵磨损", "fix": "更换过滤器后复测，仍低于下限时拆检油泵", "doc_id": "PRO-048"}
+{"kind": "fault", "product": "HY-B200", "code": "EB05", "name": "通讯中断", "cause": "总线终端电阻缺失或线缆屏蔽层接地不良", "fix": "检查终端电阻为 120 Ω，屏蔽层单端接地", "doc_id": "PRO-049"}
+{"kind": "fault", "product": "HY-B350", "code": "EB05", "name": "通讯中断", "cause": "总线终端电阻缺失或线缆屏蔽层接地不良", "fix": "检查终端电阻为 120 Ω，屏蔽层单端接地", "doc_id": "PRO-050"}
+{"kind": "fault", "product": "HY-B500", "code": "EB05", "name": "通讯中断", "cause": "总线终端电阻缺失或线缆屏蔽层接地不良", "fix": "检查终端电阻为 120 Ω，屏蔽层单端接地", "doc_id": "PRO-051"}
+{"kind": "fault", "product": "HY-B200", "code": "EB05", "name": "通讯中断", "cause": "总线终端电阻缺失或线缆屏蔽层接地不良", "fix": "检查终端电阻为 120 Ω，屏蔽层单端接地", "doc_id": "PRO-052"}
+{"kind": "fault", "product": "HY-B200", "code": "EB06", "name": "压力建立缓慢", "cause": "进气阀开度不足或管路泄漏", "fix": "肥皂水检漏，修复后做保压测试", "doc_id": "PRO-053"}
+{"kind": "fault", "product": "HY-B350", "code": "EB06", "name": "压力建立缓慢", "cause": "进气阀开度不足或管路泄漏", "fix": "肥皂水检漏，修复后做保压测试", "doc_id": "PRO-054"}
+{"kind": "fault", "product": "HY-B500", "code": "EB06", "name": "压力建立缓慢", "cause": "进气阀开度不足或管路泄漏", "fix": "肥皂水检漏，修复后做保压测试", "doc_id": "PRO-055"}
+{"kind": "fault", "product": "HY-B200", "code": "EB06", "name": "压力建立缓慢", "cause": "进气阀开度不足或管路泄漏", "fix": "肥皂水检漏，修复后做保压测试", "doc_id": "PRO-056"}
+{"kind": "fault", "product": "HY-B200", "code": "EB07", "name": "异常噪声", "cause": "轴承游隙超标或异物进入流道", "fix": "停机盘车确认异响位置，更换轴承或清理流道", "doc_id": "PRO-057"}
+{"kind": "fault", "product": "HY-B350", "code": "EB07", "name": "异常噪声", "cause": "轴承游隙超标或异物进入流道", "fix": "停机盘车确认异响位置，更换轴承或清理流道", "doc_id": "PRO-058"}
+{"kind": "fault", "product": "HY-B500", "code": "EB07", "name": "异常噪声", "cause": "轴承游隙超标或异物进入流道", "fix": "停机盘车确认异响位置，更换轴承或清理流道", "doc_id": "PRO-059"}
+{"kind": "fault", "product": "HY-B200", "code": "EB07", "name": "异常噪声", "cause": "轴承游隙超标或异物进入流道", "fix": "停机盘车确认异响位置，更换轴承或清理流道", "doc_id": "PRO-060"}
+{"kind": "fault", "product": "HY-B200", "code": "EB08", "name": "频繁启停", "cause": "压力带设置过窄或储气罐容积不足", "fix": "将压力带放宽至 0.15 MPa 以上，核算储气罐容积", "doc_id": "PRO-061"}
+{"kind": "fault", "product": "HY-B350", "code": "EB08", "name": "频繁启停", "cause": "压力带设置过窄或储气罐容积不足", "fix": "将压力带放宽至 0.15 MPa 以上，核算储气罐容积", "doc_id": "PRO-062"}
+{"kind": "fault", "product": "HY-B500", "code": "EB08", "name": "频繁启停", "cause": "压力带设置过窄或储气罐容积不足", "fix": "将压力带放宽至 0.15 MPa 以上，核算储气罐容积", "doc_id": "PRO-063"}
+{"kind": "fault", "product": "HY-B200", "code": "EB08", "name": "频繁启停", "cause": "压力带设置过窄或储气罐容积不足", "fix": "将压力带放宽至 0.15 MPa 以上，核算储气罐容积", "doc_id": "PRO-064"}
+{"kind": "fault", "product": "HY-D90", "code": "ED01", "name": "排气温度过高", "cause": "冷却风道积尘或冷却液液位低于下限", "fix": "停机冷却后清理风道，补液至上下限之间，复测温度", "doc_id": "PRO-065"}
+{"kind": "fault", "product": "HY-D132", "code": "ED01", "name": "排气温度过高", "cause": "冷却风道积尘或冷却液液位低于下限", "fix": "停机冷却后清理风道，补液至上下限之间，复测温度", "doc_id": "PRO-066"}
+{"kind": "fault", "product": "HY-D200", "code": "ED01", "name": "排气温度过高", "cause": "冷却风道积尘或冷却液液位低于下限", "fix": "停机冷却后清理风道，补液至上下限之间，复测温度", "doc_id": "PRO-067"}
+{"kind": "fault", "product": "HY-D90", "code": "ED01", "name": "排气温度过高", "cause": "冷却风道积尘或冷却液液位低于下限", "fix": "停机冷却后清理风道，补液至上下限之间，复测温度", "doc_id": "PRO-068"}
+{"kind": "fault", "product": "HY-D90", "code": "ED02", "name": "启动电流超限", "cause": "电源电压低于额定值 10% 或绕组绝缘下降", "fix": "测量三相电压与绝缘电阻，绝缘低于 1 MΩ 时送修", "doc_id": "PRO-069"}
+{"kind": "fault", "product": "HY-D132", "code": "ED02", "name": "启动电流超限", "cause": "电源电压低于额定值 10% 或绕组绝缘下降", "fix": "测量三相电压与绝缘电阻，绝缘低于 1 MΩ 时送修", "doc_id": "PRO-070"}
+{"kind": "fault", "product": "HY-D200", "code": "ED02", "name": "启动电流超限", "cause": "电源电压低于额定值 10% 或绕组绝缘下降", "fix": "测量三相电压与绝缘电阻，绝缘低于 1 MΩ 时送修", "doc_id": "PRO-071"}
+{"kind": "fault", "product": "HY-D90", "code": "ED02", "name": "启动电流超限", "cause": "电源电压低于额定值 10% 或绕组绝缘下降", "fix": "测量三相电压与绝缘电阻，绝缘低于 1 MΩ 时送修", "doc_id": "PRO-072"}
+{"kind": "fault", "product": "HY-D90", "code": "ED03", "name": "振动值超限", "cause": "地脚螺栓松动或联轴器对中偏差超过 0.1 mm", "fix": "按对角顺序复紧地脚螺栓，重新对中至 0.05 mm 以内", "doc_id": "PRO-073"}
+{"kind": "fault", "product": "HY-D132", "code": "ED03", "name": "振动值超限", "cause": "地脚螺栓松动或联轴器对中偏差超过 0.1 mm", "fix": "按对角顺序复紧地脚螺栓，重新对中至 0.05 mm 以内", "doc_id": "PRO-074"}
+{"kind": "fault", "product": "HY-D200", "code": "ED03", "name": "振动值超限", "cause": "地脚螺栓松动或联轴器对中偏差超过 0.1 mm", "fix": "按对角顺序复紧地脚螺栓，重新对中至 0.05 mm 以内", "doc_id": "PRO-075"}
+{"kind": "fault", "product": "HY-D90", "code": "ED03", "name": "振动值超限", "cause": "地脚螺栓松动或联轴器对中偏差超过 0.1 mm", "fix": "按对角顺序复紧地脚螺栓，重新对中至 0.05 mm 以内", "doc_id": "PRO-076"}
+{"kind": "fault", "product": "HY-D90", "code": "ED04", "name": "油压低于下限", "cause": "油路过滤器堵塞或油泵磨损", "fix": "更换过滤器后复测，仍低于下限时拆检油泵", "doc_id": "PRO-077"}
+{"kind": "fault", "product": "HY-D132", "code": "ED04", "name": "油压低于下限", "cause": "油路过滤器堵塞或油泵磨损", "fix": "更换过滤器后复测，仍低于下限时拆检油泵", "doc_id": "PRO-078"}
+{"kind": "fault", "product": "HY-D200", "code": "ED04", "name": "油压低于下限", "cause": "油路过滤器堵塞或油泵磨损", "fix": "更换过滤器后复测，仍低于下限时拆检油泵", "doc_id": "PRO-079"}
+{"kind": "fault", "product": "HY-D90", "code": "ED04", "name": "油压低于下限", "cause": "油路过滤器堵塞或油泵磨损", "fix": "更换过滤器后复测，仍低于下限时拆检油泵", "doc_id": "PRO-080"}
+{"kind": "fault", "product": "HY-D90", "code": "ED05", "name": "通讯中断", "cause": "总线终端电阻缺失或线缆屏蔽层接地不良", "fix": "检查终端电阻为 120 Ω，屏蔽层单端接地", "doc_id": "PRO-081"}
+{"kind": "fault", "product": "HY-D132", "code": "ED05", "name": "通讯中断", "cause": "总线终端电阻缺失或线缆屏蔽层接地不良", "fix": "检查终端电阻为 120 Ω，屏蔽层单端接地", "doc_id": "PRO-082"}
+{"kind": "fault", "product": "HY-D200", "code": "ED05", "name": "通讯中断", "cause": "总线终端电阻缺失或线缆屏蔽层接地不良", "fix": "检查终端电阻为 120 Ω，屏蔽层单端接地", "doc_id": "PRO-083"}
+{"kind": "fault", "product": "HY-D90", "code": "ED05", "name": "通讯中断", "cause": "总线终端电阻缺失或线缆屏蔽层接地不良", "fix": "检查终端电阻为 120 Ω，屏蔽层单端接地", "doc_id": "PRO-084"}
+{"kind": "fault", "product": "HY-D90", "code": "ED06", "name": "压力建立缓慢", "cause": "进气阀开度不足或管路泄漏", "fix": "肥皂水检漏，修复后做保压测试", "doc_id": "PRO-085"}
+{"kind": "fault", "product": "HY-D132", "code": "ED06", "name": "压力建立缓慢", "cause": "进气阀开度不足或管路泄漏", "fix": "肥皂水检漏，修复后做保压测试", "doc_id": "PRO-086"}
+{"kind": "fault", "product": "HY-D200", "code": "ED06", "name": "压力建立缓慢", "cause": "进气阀开度不足或管路泄漏", "fix": "肥皂水检漏，修复后做保压测试", "doc_id": "PRO-087"}
+{"kind": "fault", "product": "HY-D90", "code": "ED06", "name": "压力建立缓慢", "cause": "进气阀开度不足或管路泄漏", "fix": "肥皂水检漏，修复后做保压测试", "doc_id": "PRO-088"}
+{"kind": "fault", "product": "HY-D90", "code": "ED07", "name": "异常噪声", "cause": "轴承游隙超标或异物进入流道", "fix": "停机盘车确认异响位置，更换轴承或清理流道", "doc_id": "PRO-089"}
+{"kind": "fault", "product": "HY-D132", "code": "ED07", "name": "异常噪声", "cause": "轴承游隙超标或异物进入流道", "fix": "停机盘车确认异响位置，更换轴承或清理流道", "doc_id": "PRO-090"}
+{"kind": "fault", "product": "HY-D200", "code": "ED07", "name": "异常噪声", "cause": "轴承游隙超标或异物进入流道", "fix": "停机盘车确认异响位置，更换轴承或清理流道", "doc_id": "PRO-091"}
+{"kind": "fault", "product": "HY-D90", "code": "ED07", "name": "异常噪声", "cause": "轴承游隙超标或异物进入流道", "fix": "停机盘车确认异响位置，更换轴承或清理流道", "doc_id": "PRO-092"}
+{"kind": "fault", "product": "HY-D90", "code": "ED08", "name": "频繁启停", "cause": "压力带设置过窄或储气罐容积不足", "fix": "将压力带放宽至 0.15 MPa 以上，核算储气罐容积", "doc_id": "PRO-093"}
+{"kind": "fault", "product": "HY-D132", "code": "ED08", "name": "频繁启停", "cause": "压力带设置过窄或储气罐容积不足", "fix": "将压力带放宽至 0.15 MPa 以上，核算储气罐容积", "doc_id": "PRO-094"}
+{"kind": "fault", "product": "HY-D200", "code": "ED08", "name": "频繁启停", "cause": "压力带设置过窄或储气罐容积不足", "fix": "将压力带放宽至 0.15 MPa 以上，核算储气罐容积", "doc_id": "PRO-095"}
+{"kind": "fault", "product": "HY-D90", "code": "ED08", "name": "频繁启停", "cause": "压力带设置过窄或储气罐容积不足", "fix": "将压力带放宽至 0.15 MPa 以上，核算储气罐容积", "doc_id": "PRO-096"}
+{"kind": "torque", "product": "HY-K55", "part": "地脚螺栓", "value": 85, "unit": "N·m", "doc_id": "NOT-001"}
+{"kind": "torque", "product": "HY-K75", "part": "地脚螺栓", "value": 120, "unit": "N·m", "doc_id": "NOT-002"}
+{"kind": "torque", "product": "HY-K110", "part": "地脚螺栓", "value": 210, "unit": "N·m", "doc_id": "NOT-003"}
+{"kind": "torque", "product": "HY-K55", "part": "端盖螺栓", "value": 25, "unit": "N·m", "doc_id": "NOT-004"}
+{"kind": "torque", "product": "HY-K75", "part": "端盖螺栓", "value": 40, "unit": "N·m", "doc_id": "NOT-005"}
+{"kind": "torque", "product": "HY-K110", "part": "端盖螺栓", "value": 65, "unit": "N·m", "doc_id": "NOT-006"}
+{"kind": "torque", "product": "HY-K55", "part": "联轴器螺栓", "value": 45, "unit": "N·m", "doc_id": "NOT-007"}
+{"kind": "torque", "product": "HY-K75", "part": "联轴器螺栓", "value": 70, "unit": "N·m", "doc_id": "NOT-008"}
+{"kind": "torque", "product": "HY-K110", "part": "联轴器螺栓", "value": 110, "unit": "N·m", "doc_id": "NOT-009"}
+{"kind": "torque", "product": "HY-K55", "part": "法兰螺栓", "value": 60, "unit": "N·m", "doc_id": "NOT-010"}
+{"kind": "torque", "product": "HY-K75", "part": "法兰螺栓", "value": 95, "unit": "N·m", "doc_id": "NOT-011"}
+{"kind": "torque", "product": "HY-K110", "part": "法兰螺栓", "value": 150, "unit": "N·m", "doc_id": "NOT-012"}
+{"kind": "torque", "product": "HY-B200", "part": "地脚螺栓", "value": 85, "unit": "N·m", "doc_id": "NOT-013"}
+{"kind": "torque", "product": "HY-B350", "part": "地脚螺栓", "value": 120, "unit": "N·m", "doc_id": "NOT-014"}
+{"kind": "torque", "product": "HY-B500", "part": "地脚螺栓", "value": 210, "unit": "N·m", "doc_id": "NOT-015"}
+{"kind": "torque", "product": "HY-B200", "part": "端盖螺栓", "value": 25, "unit": "N·m", "doc_id": "NOT-016"}
+{"kind": "torque", "product": "HY-B350", "part": "端盖螺栓", "value": 40, "unit": "N·m", "doc_id": "NOT-017"}
+{"kind": "torque", "product": "HY-B500", "part": "端盖螺栓", "value": 65, "unit": "N·m", "doc_id": "NOT-018"}
+{"kind": "torque", "product": "HY-B200", "part": "联轴器螺栓", "value": 45, "unit": "N·m", "doc_id": "NOT-019"}
+{"kind": "torque", "product": "HY-B350", "part": "联轴器螺栓", "value": 70, "unit": "N·m", "doc_id": "NOT-020"}
+{"kind": "torque", "product": "HY-B500", "part": "联轴器螺栓", "value": 110, "unit": "N·m", "doc_id": "NOT-021"}
+{"kind": "torque", "product": "HY-B200", "part": "法兰螺栓", "value": 60, "unit": "N·m", "doc_id": "NOT-022"}
+{"kind": "torque", "product": "HY-B350", "part": "法兰螺栓", "value": 95, "unit": "N·m", "doc_id": "NOT-023"}
+{"kind": "torque", "product": "HY-B500", "part": "法兰螺栓", "value": 150, "unit": "N·m", "doc_id": "NOT-024"}
+{"kind": "torque", "product": "HY-D90", "part": "地脚螺栓", "value": 85, "unit": "N·m", "doc_id": "NOT-025"}
+{"kind": "torque", "product": "HY-D132", "part": "地脚螺栓", "value": 120, "unit": "N·m", "doc_id": "NOT-026"}
+{"kind": "torque", "product": "HY-D200", "part": "地脚螺栓", "value": 210, "unit": "N·m", "doc_id": "NOT-027"}
+{"kind": "torque", "product": "HY-D90", "part": "端盖螺栓", "value": 25, "unit": "N·m", "doc_id": "NOT-028"}
+{"kind": "torque", "product": "HY-D132", "part": "端盖螺栓", "value": 40, "unit": "N·m", "doc_id": "NOT-029"}
+{"kind": "torque", "product": "HY-D200", "part": "端盖螺栓", "value": 65, "unit": "N·m", "doc_id": "NOT-030"}
+{"kind": "torque", "product": "HY-D90", "part": "联轴器螺栓", "value": 45, "unit": "N·m", "doc_id": "NOT-031"}
+{"kind": "torque", "product": "HY-D132", "part": "联轴器螺栓", "value": 70, "unit": "N·m", "doc_id": "NOT-032"}
+{"kind": "torque", "product": "HY-D200", "part": "联轴器螺栓", "value": 110, "unit": "N·m", "doc_id": "NOT-033"}
+{"kind": "torque", "product": "HY-D90", "part": "法兰螺栓", "value": 60, "unit": "N·m", "doc_id": "NOT-034"}
+{"kind": "torque", "product": "HY-D132", "part": "法兰螺栓", "value": 95, "unit": "N·m", "doc_id": "NOT-035"}
+{"kind": "torque", "product": "HY-D200", "part": "法兰螺栓", "value": 150, "unit": "N·m", "doc_id": "NOT-036"}

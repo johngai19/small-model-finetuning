@@ -1,0 +1,17 @@
+# Pinned versions from the book's lock table (verified on PyPI, 2026-12-06).
+# The exact installed set used for the runs in runs/ is in requirements-freeze.txt.
+torch==2.15.0
+transformers==5.26.0
+trl==1.19.0
+peft==0.22.0
+accelerate==1.16.0
+bitsandbytes==0.50.2
+datasets==5.2.0
+sentencepiece==0.2.3
+gguf==0.19.0
+llama-cpp-python==0.3.38
+safetensors
+numpy
+requests
+tqdm
+jsonschema
