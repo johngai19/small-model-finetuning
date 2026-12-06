@@ -1,0 +1,9 @@
+{
+  "base": "LiquidAI/LFM3-1.7B",
+  "sft_adapter": "/root/finetune-book/code/ch05/lora_small",
+  "pairs": 80,
+  "max_steps": 30,
+  "train_loss": 0.16292913059393566,
+  "train_runtime_s": 104.3,
+  "peak_gpu_mem_gb": 3.52
+}
