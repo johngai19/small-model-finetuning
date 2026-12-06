@@ -1,0 +1,10 @@
+{
+  "model": "LiquidAI/LFM3-1.7B",
+  "qlora": true,
+  "rank": 16,
+  "rows": 206,
+  "epochs": 2.0,
+  "train_loss": 0.34304139932366806,
+  "train_runtime_s": 86.8,
+  "peak_gpu_mem_gb": 1.37
+}
