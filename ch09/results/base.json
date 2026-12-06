@@ -1,0 +1,9 @@
+{
+  "perplexity_general": 118.081,
+  "mcq_accuracy": 0.875,
+  "mcq_correct": 7,
+  "mcq_n": 8,
+  "label": "base",
+  "model": "LiquidAI/LFM3-1.7B",
+  "adapter": null
+}

@@ -1,0 +1,9 @@
+{
+  "perplexity_general": 116.423,
+  "mcq_accuracy": 0.875,
+  "mcq_correct": 7,
+  "mcq_n": 8,
+  "label": "full_sft",
+  "model": "ch04/full_sft",
+  "adapter": null
+}
