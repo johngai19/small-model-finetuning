@@ -1,0 +1,10 @@
+{
+  "model": "Qwen/Qwen3.5-9B",
+  "qlora": true,
+  "rank": 16,
+  "rows": 200,
+  "epochs": 1.0,
+  "train_loss": 0.07920500107109546,
+  "train_runtime_s": 203.4,
+  "peak_gpu_mem_gb": 7.63
+}
