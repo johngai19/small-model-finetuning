@@ -1,0 +1,29 @@
+{
+  "n": 20,
+  "json_parse_rate": 1.0,
+  "exact_match": 1.0,
+  "field_accuracy": 1.0,
+  "latency_s": [
+    0.64,
+    0.74,
+    0.71,
+    0.53,
+    0.55,
+    0.64,
+    0.53,
+    0.62,
+    0.51,
+    0.51,
+    0.45,
+    0.28,
+    0.4,
+    0.41,
+    0.41,
+    0.28,
+    0.4,
+    0.4,
+    0.4,
+    0.43
+  ],
+  "model": "/root/finetune-book/code/ch05/lora_small_merged"
+}
