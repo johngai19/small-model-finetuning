@@ -1,0 +1,16 @@
+{
+  "extract": {
+    "n": 20,
+    "json_parse_rate": 1.0,
+    "exact_match": 1.0,
+    "field_accuracy": 1.0,
+    "seconds": 77.8
+  },
+  "tool": {
+    "n": 20,
+    "json_parse_rate": 1.0,
+    "exact_match": 0.9,
+    "field_accuracy": 0.963,
+    "seconds": 47.4
+  }
+}
