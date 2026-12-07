@@ -18,7 +18,7 @@ from shared_lib import DATA_DIR, SMALL_MODEL, load_jsonl, parse_json_loose, scor
 def gen_local(model_id, adapter, rows, max_new=160, bs=8):
     import torch
     from transformers import AutoModelForCausalLM, AutoTokenizer
-    tok = AutoTokenizer.from_pretrained(adapter or model_id)
+    tok = AutoTokenizer.from_pretrained(model_id)
     tok.padding_side = "left"
     if tok.pad_token is None:
         tok.pad_token = tok.eos_token
