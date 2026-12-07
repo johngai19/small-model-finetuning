@@ -45,7 +45,7 @@ def ngrams(text, n=8):
 
 def call_teacher(base, key, model, prompt):
     body = json.dumps({"model": model, "messages": [{"role": "user", "content": prompt}],
-                       "temperature": 0.9, "max_tokens": 8000}).encode()
+                       "temperature": 0.9, "max_tokens": 32000}).encode()
     req = urllib.request.Request(base.rstrip("/") + "/chat/completions", data=body,
                                  headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=300) as r:
