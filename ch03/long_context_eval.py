@@ -57,7 +57,7 @@ def score_long(preds, golds):
 def gen(model_id, adapter, rows, rope_factor=0.0):
     import torch
     from transformers import AutoModelForCausalLM, AutoTokenizer
-    tok = AutoTokenizer.from_pretrained(adapter or model_id)
+    tok = AutoTokenizer.from_pretrained(model_id)
     tok.padding_side = "left"
     if tok.pad_token is None:
         tok.pad_token = tok.eos_token
