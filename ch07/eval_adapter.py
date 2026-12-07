@@ -26,7 +26,7 @@ def main():
     from transformers import AutoModelForCausalLM, AutoTokenizer
     from evaluate import gen_local  # noqa: F401  (keeps harness import path warm)
 
-    tok = AutoTokenizer.from_pretrained(args.sft_adapter)
+    tok = AutoTokenizer.from_pretrained(SMALL_MODEL)
     tok.padding_side = "left"
     if tok.pad_token is None:
         tok.pad_token = tok.eos_token
