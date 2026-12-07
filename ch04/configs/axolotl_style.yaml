@@ -1,0 +1,16 @@
+# Axolotl reference config for the same run (runs with `accelerate launch -m axolotl.cli.train`)
+base_model: LiquidAI/LFM3-1.7B
+datasets:
+  - path: ../ch02/data/mixed_train.jsonl
+    type: chat_template
+adapter: lora
+lora_r: 16
+lora_alpha: 32
+lora_target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+sequence_len: 512
+micro_batch_size: 2
+gradient_accumulation_steps: 4
+num_epochs: 1
+learning_rate: 0.0001
+bf16: true
+output_dir: framework_out
